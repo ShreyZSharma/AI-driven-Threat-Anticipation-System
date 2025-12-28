@@ -1,0 +1,901 @@
+event_id,user_id,timestamp,login_hour,ip_address,device,location,action_type,resource,is_new_ip,is_new_device,after_hours,resource_count,access_frequency,anomaly_score,anomaly_flag,risk_level,explanation
+17,U1,2025-12-26 01:32:00,1,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,0,0.1586793886616821,0,LOW,Access outside office hours; Repeated access to sensitive file
+18,U1,2025-12-26 01:38:00,1,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,1,0.1258789683270735,0,LOW,Access outside office hours; Repeated access to sensitive file
+29,U1,2025-12-26 01:57:00,1,192.168.0.220,MacBook,Chennai,file_access,source_code.zip,0,1,1,18,2,-0.0348632788530434,1,LOW,New device detected; Access outside office hours; Repeated access to sensitive file
+7,U1,2025-12-26 02:01:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,3,0.2184563327031133,0,LOW,Access outside office hours; Repeated access to sensitive file
+1,U1,2025-12-26 02:08:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,4,0.1966345094787442,0,LOW,Access outside office hours; Repeated access to sensitive file
+21,U1,2025-12-26 02:13:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,5,0.1597342044625954,0,LOW,Access outside office hours; Repeated access to sensitive file
+13,U1,2025-12-26 03:02:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,2,0.0749297230016233,0,LOW,Access outside office hours; Repeated access to sensitive file
+23,U1,2025-12-26 03:20:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+14,U1,2025-12-26 03:41:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+4,U1,2025-12-26 04:06:00,4,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,2,0.0749297230016233,0,LOW,Access outside office hours; Repeated access to sensitive file
+10,U1,2025-12-26 04:27:00,4,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,2,0.0749297230016233,0,LOW,Access outside office hours; Repeated access to sensitive file
+12,U1,2025-12-26 04:35:00,4,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,3,0.2184563327031133,0,LOW,Access outside office hours; Repeated access to sensitive file
+3,U1,2025-12-26 04:38:00,4,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+9,U1,2025-12-26 05:10:00,5,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,3,0.1519403973550339,0,LOW,Access outside office hours; Repeated access to sensitive file
+24,U1,2025-12-26 05:49:00,5,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,1,0.0467770741480121,0,LOW,Access outside office hours; Repeated access to sensitive file
+5,U1,2025-12-26 06:50:00,6,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,0,0.0720961973697308,0,LOW,Access outside office hours; Repeated access to sensitive file
+26,U1,2025-12-26 06:57:00,6,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,1,0.0467770741480121,0,LOW,Access outside office hours; Repeated access to sensitive file
+28,U1,2025-12-26 07:17:00,7,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+8,U1,2025-12-26 08:18:00,8,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,0,0.1345936685566365,0,LOW,Access outside office hours; Repeated access to sensitive file
+2,U1,2025-12-26 08:32:00,8,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,1,0.0467770741480121,0,LOW,Access outside office hours; Repeated access to sensitive file
+20,U1,2025-12-26 08:36:00,8,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,2,0.0749297230016233,0,LOW,Access outside office hours; Repeated access to sensitive file
+22,U1,2025-12-26 08:45:00,8,30.171.134.180,Linux-Workstation,Chennai,file_access,source_code.zip,1,0,1,18,3,-0.0047620434603472,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+30,U1,2025-12-26 09:06:00,9,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,0,37,4,-0.027196013352864,1,LOW,Repeated access to sensitive file
+15,U1,2025-12-26 10:08:00,10,73.225.51.73,Linux-Workstation,Chennai,file_access,payroll.xlsx,1,0,0,37,0,-0.1359626361820424,1,MEDIUM,New IP address detected; Repeated access to sensitive file
+6,U1,2025-12-26 10:15:00,10,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,0,15,1,0.0346042355865949,0,LOW,Repeated access to sensitive file
+27,U1,2025-12-26 10:18:00,10,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,0,37,2,-0.012321375800539,1,LOW,Repeated access to sensitive file
+19,U1,2025-12-26 10:19:00,10,45.244.40.60,Linux-Workstation,Chennai,file_access,payroll.xlsx,1,0,0,37,3,-0.1059450665328781,1,MEDIUM,New IP address detected; Repeated access to sensitive file
+11,U1,2025-12-26 10:25:00,10,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,0,20,4,0.0884355435074388,0,LOW,Repeated access to sensitive file
+16,U1,2025-12-26 22:40:00,22,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,0,0.00777352355876,0,LOW,Access outside office hours; Repeated access to sensitive file
+25,U1,2025-12-26 23:15:00,23,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,1,0.1910798189088104,0,LOW,Access outside office hours; Repeated access to sensitive file
+328,U1,2025-12-27 02:00:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,0,0.1345936685566365,0,LOW,Access outside office hours; Repeated access to sensitive file
+325,U1,2025-12-27 02:18:00,2,192.168.0.220,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,37,1,0.0467770741480121,0,LOW,Access outside office hours; Repeated access to sensitive file
+315,U1,2025-12-27 02:25:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,2,0.0749297230016233,0,LOW,Access outside office hours; Repeated access to sensitive file
+329,U1,2025-12-27 02:26:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+330,U1,2025-12-27 02:37:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,4,0.1966345094787442,0,LOW,Access outside office hours; Repeated access to sensitive file
+303,U1,2025-12-27 02:43:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,5,0.049475091177752,0,LOW,Access outside office hours; Repeated access to sensitive file
+316,U1,2025-12-27 02:55:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,6,0.1565343779881863,0,LOW,Access outside office hours; Repeated access to sensitive file
+321,U1,2025-12-27 03:06:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,6,0.0204296226541468,0,LOW,Access outside office hours; Repeated access to sensitive file
+304,U1,2025-12-27 03:25:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,6,0.0204296226541468,0,LOW,Access outside office hours; Repeated access to sensitive file
+309,U1,2025-12-27 03:34:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,5,0.1989291942242196,0,LOW,Access outside office hours; Repeated access to sensitive file
+306,U1,2025-12-27 03:42:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,5,0.049475091177752,0,LOW,Access outside office hours; Repeated access to sensitive file
+301,U1,2025-12-27 03:49:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,5,0.1989291942242196,0,LOW,Access outside office hours; Repeated access to sensitive file
+327,U1,2025-12-27 04:00:00,4,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,5,0.049475091177752,0,LOW,Access outside office hours; Repeated access to sensitive file
+319,U1,2025-12-27 04:40:00,4,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+305,U1,2025-12-27 04:44:00,4,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,3,0.0692818149883162,0,LOW,Access outside office hours; Repeated access to sensitive file
+307,U1,2025-12-27 04:50:00,4,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,3,0.1519403973550339,0,LOW,Access outside office hours; Repeated access to sensitive file
+317,U1,2025-12-27 05:16:00,5,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,3,0.2184563327031133,0,LOW,Access outside office hours; Repeated access to sensitive file
+323,U1,2025-12-27 05:18:00,5,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+320,U1,2025-12-27 05:41:00,5,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,4,0.0576181172345842,0,LOW,Access outside office hours; Repeated access to sensitive file
+311,U1,2025-12-27 05:56:00,5,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,3,0.0692818149883162,0,LOW,Access outside office hours; Repeated access to sensitive file
+302,U1,2025-12-27 06:51:00,6,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,1,0.1258789683270735,0,LOW,Access outside office hours; Repeated access to sensitive file
+310,U1,2025-12-27 06:52:00,6,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,2,0.1405502970350287,0,LOW,Access outside office hours; Repeated access to sensitive file
+324,U1,2025-12-27 07:34:00,7,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,2,0.0749297230016233,0,LOW,Access outside office hours; Repeated access to sensitive file
+318,U1,2025-12-27 07:40:00,7,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+326,U1,2025-12-27 07:41:00,7,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+308,U1,2025-12-27 08:22:00,8,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,3,0.0692818149883162,0,LOW,Access outside office hours; Repeated access to sensitive file
+314,U1,2025-12-27 08:46:00,8,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,1,0.1258789683270735,0,LOW,Access outside office hours; Repeated access to sensitive file
+322,U1,2025-12-27 09:22:00,9,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,0,20,2,0.1226890055428768,0,LOW,Repeated access to sensitive file
+313,U1,2025-12-27 09:49:00,9,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,0,18,1,0.0727604834463404,0,LOW,Repeated access to sensitive file
+312,U1,2025-12-27 10:22:00,10,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,0,37,2,-0.012321375800539,1,LOW,Repeated access to sensitive file
+629,U1,2025-12-28 01:34:00,1,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,0,0.00777352355876,0,LOW,Access outside office hours; Repeated access to sensitive file
+612,U1,2025-12-28 01:35:00,1,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,1,0.0467770741480121,0,LOW,Access outside office hours; Repeated access to sensitive file
+602,U1,2025-12-28 01:43:00,1,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+624,U1,2025-12-28 02:02:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+608,U1,2025-12-28 02:03:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,4,0.1243384086957788,0,LOW,Access outside office hours; Repeated access to sensitive file
+623,U1,2025-12-28 02:06:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,5,0.049475091177752,0,LOW,Access outside office hours; Repeated access to sensitive file
+625,U1,2025-12-28 02:39:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,4,0.1966345094787442,0,LOW,Access outside office hours; Repeated access to sensitive file
+620,U1,2025-12-28 02:51:00,2,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,4,0.0576181172345842,0,LOW,Access outside office hours; Repeated access to sensitive file
+616,U1,2025-12-28 03:29:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,2,0.1405502970350287,0,LOW,Access outside office hours; Repeated access to sensitive file
+626,U1,2025-12-28 03:38:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,3,0.2184563327031133,0,LOW,Access outside office hours; Repeated access to sensitive file
+619,U1,2025-12-28 03:43:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,3,0.0692818149883162,0,LOW,Access outside office hours; Repeated access to sensitive file
+604,U1,2025-12-28 03:59:00,3,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+627,U1,2025-12-28 04:35:00,4,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+621,U1,2025-12-28 05:01:00,5,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,1,0.0467770741480121,0,LOW,Access outside office hours; Repeated access to sensitive file
+607,U1,2025-12-28 05:06:00,5,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,2,0.0749297230016233,0,LOW,Access outside office hours; Repeated access to sensitive file
+628,U1,2025-12-28 05:19:00,5,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,3,0.1519403973550339,0,LOW,Access outside office hours; Repeated access to sensitive file
+609,U1,2025-12-28 06:12:00,6,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,1,0.1258789683270735,0,LOW,Access outside office hours; Repeated access to sensitive file
+613,U1,2025-12-28 06:35:00,6,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,1,0.1910798189088104,0,LOW,Access outside office hours; Repeated access to sensitive file
+603,U1,2025-12-28 06:47:00,6,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,1,15,2,0.1405502970350287,0,LOW,Access outside office hours; Repeated access to sensitive file
+606,U1,2025-12-28 06:51:00,6,192.168.0.220,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,1,1,37,3,-0.0837557772716223,1,MEDIUM,New device detected; Access outside office hours; Repeated access to sensitive file
+615,U1,2025-12-28 06:54:00,6,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,4,0.0576181172345842,0,LOW,Access outside office hours; Repeated access to sensitive file
+614,U1,2025-12-28 07:17:00,7,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,4,0.0576181172345842,0,LOW,Access outside office hours; Repeated access to sensitive file
+610,U1,2025-12-28 07:27:00,7,22.150.123.164,Linux-Workstation,Chennai,file_access,source_code.zip,1,0,1,18,5,-0.0355935896811946,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+617,U1,2025-12-28 08:04:00,8,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,1,37,2,0.0749297230016233,0,LOW,Access outside office hours; Repeated access to sensitive file
+618,U1,2025-12-28 08:06:00,8,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,3,0.2184563327031133,0,LOW,Access outside office hours; Repeated access to sensitive file
+605,U1,2025-12-28 08:57:00,8,192.168.0.220,Linux-Workstation,Chennai,file_access,report.docx,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+601,U1,2025-12-28 09:33:00,9,192.168.0.220,Linux-Workstation,Chennai,file_access,payroll.xlsx,0,0,0,37,1,-0.0343829482346346,1,LOW,Repeated access to sensitive file
+611,U1,2025-12-28 09:46:00,9,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,0,15,2,0.0505981166575296,0,LOW,Repeated access to sensitive file
+630,U1,2025-12-28 10:14:00,10,192.168.0.220,Linux-Workstation,Chennai,file_access,design.pdf,0,0,0,15,2,0.0505981166575296,0,LOW,Repeated access to sensitive file
+622,U1,2025-12-28 22:42:00,22,192.168.0.220,Linux-Workstation,Chennai,file_access,source_code.zip,0,0,1,18,0,0.1345936685566365,0,LOW,Access outside office hours; Repeated access to sensitive file
+271,U10,2025-12-26 01:47:00,1,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,0,0.1144163152972803,0,LOW,Access outside office hours; Repeated access to sensitive file
+281,U10,2025-12-26 01:51:00,1,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+294,U10,2025-12-26 01:58:00,1,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+293,U10,2025-12-26 02:04:00,2,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+292,U10,2025-12-26 02:42:00,2,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,4,0.2275834248468377,0,LOW,Access outside office hours; Repeated access to sensitive file
+290,U10,2025-12-26 03:14:00,3,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,1,0.1712918123387334,0,LOW,Access outside office hours; Repeated access to sensitive file
+282,U10,2025-12-26 03:26:00,3,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,2,0.1855036252725257,0,LOW,Access outside office hours; Repeated access to sensitive file
+277,U10,2025-12-26 04:26:00,4,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,1,0.1712918123387334,0,LOW,Access outside office hours; Repeated access to sensitive file
+298,U10,2025-12-26 04:58:00,4,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,1,0.1671206444474879,0,LOW,Access outside office hours; Repeated access to sensitive file
+287,U10,2025-12-26 05:47:00,5,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,1,0.1712918123387334,0,LOW,Access outside office hours; Repeated access to sensitive file
+276,U10,2025-12-26 06:20:00,6,34.70.65.103,Windows-Laptop,Bangalore,file_access,report.docx,1,1,1,20,1,-0.1100212534454161,1,MEDIUM,New IP address detected; New device detected; Access outside office hours; Repeated access to sensitive file
+300,U10,2025-12-26 06:43:00,6,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,2,0.2328972382826205,0,LOW,Access outside office hours; Repeated access to sensitive file
+272,U10,2025-12-26 06:44:00,6,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+285,U10,2025-12-26 06:48:00,6,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+274,U10,2025-12-26 06:49:00,6,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+275,U10,2025-12-26 07:21:00,7,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+279,U10,2025-12-26 07:28:00,7,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,5,0.1765508520564765,0,LOW,Access outside office hours; Repeated access to sensitive file
+288,U10,2025-12-26 07:57:00,7,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,2,0.197597010548959,0,LOW,Access outside office hours; Repeated access to sensitive file
+286,U10,2025-12-26 08:09:00,8,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+295,U10,2025-12-26 08:16:00,8,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,4,0.1749121652839881,0,LOW,Access outside office hours; Repeated access to sensitive file
+280,U10,2025-12-26 08:28:00,8,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,4,0.2275834248468377,0,LOW,Access outside office hours; Repeated access to sensitive file
+299,U10,2025-12-26 08:59:00,8,192.168.0.45,Windows-Laptop,Bangalore,file_access,source_code.zip,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+278,U10,2025-12-26 09:07:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,0,29,4,0.0663175931179699,0,LOW,Repeated access to sensitive file
+296,U10,2025-12-26 09:15:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,24,4,0.1010784753210406,0,LOW,Repeated access to sensitive file
+291,U10,2025-12-26 09:33:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,24,3,0.1176647843598882,0,LOW,Repeated access to sensitive file
+289,U10,2025-12-26 09:39:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,0,29,4,0.0663175931179699,0,LOW,Repeated access to sensitive file
+297,U10,2025-12-26 09:40:00,9,34.15.55.109,Linux-Workstation,Bangalore,file_access,design.pdf,1,0,0,24,5,-0.072576581200033,1,MEDIUM,New IP address detected; Repeated access to sensitive file
+273,U10,2025-12-26 09:50:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,0,29,6,0.0012656589652793,0,LOW,Repeated access to sensitive file
+284,U10,2025-12-26 10:08:00,10,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,24,5,0.0805114988899441,0,LOW,Repeated access to sensitive file
+283,U10,2025-12-26 10:17:00,10,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,24,5,0.0805114988899441,0,LOW,Repeated access to sensitive file
+586,U10,2025-12-27 01:58:00,1,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,0,0.1586793886616821,0,LOW,Access outside office hours; Repeated access to sensitive file
+592,U10,2025-12-27 02:11:00,2,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,1,0.1712918123387334,0,LOW,Access outside office hours; Repeated access to sensitive file
+581,U10,2025-12-27 02:30:00,2,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,2,0.197597010548959,0,LOW,Access outside office hours; Repeated access to sensitive file
+580,U10,2025-12-27 02:48:00,2,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+575,U10,2025-12-27 02:52:00,2,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,4,0.2275834248468377,0,LOW,Access outside office hours; Repeated access to sensitive file
+595,U10,2025-12-27 02:54:00,2,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,5,0.1765508520564765,0,LOW,Access outside office hours; Repeated access to sensitive file
+578,U10,2025-12-27 02:58:00,2,192.168.0.45,Windows-Laptop,Bangalore,file_access,source_code.zip,0,0,1,17,6,0.1111885230717872,0,LOW,Access outside office hours; Repeated access to sensitive file
+597,U10,2025-12-27 03:26:00,3,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,5,0.1989291942242196,0,LOW,Access outside office hours; Repeated access to sensitive file
+572,U10,2025-12-27 03:39:00,3,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,5,0.2018516394900408,0,LOW,Access outside office hours; Repeated access to sensitive file
+583,U10,2025-12-27 03:51:00,3,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,5,0.1765508520564765,0,LOW,Access outside office hours; Repeated access to sensitive file
+582,U10,2025-12-27 04:20:00,4,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+587,U10,2025-12-27 04:25:00,4,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,4,0.2275834248468377,0,LOW,Access outside office hours; Repeated access to sensitive file
+598,U10,2025-12-27 05:18:00,5,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,2,0.197597010548959,0,LOW,Access outside office hours; Repeated access to sensitive file
+590,U10,2025-12-27 06:22:00,6,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,0,0.1707933529060254,0,LOW,Access outside office hours; Repeated access to sensitive file
+591,U10,2025-12-27 06:26:00,6,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,1,0.2183723170251854,0,LOW,Access outside office hours; Repeated access to sensitive file
+594,U10,2025-12-27 06:43:00,6,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,2,0.197597010548959,0,LOW,Access outside office hours; Repeated access to sensitive file
+588,U10,2025-12-27 06:46:00,6,192.168.0.45,MacBook,Bangalore,file_access,payroll.xlsx,0,1,1,29,3,-0.052721432396415,1,MEDIUM,New device detected; Access outside office hours; Repeated access to sensitive file
+599,U10,2025-12-27 06:59:00,6,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,4,0.2275834248468377,0,LOW,Access outside office hours; Repeated access to sensitive file
+571,U10,2025-12-27 07:02:00,7,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,5,0.1989291942242196,0,LOW,Access outside office hours; Repeated access to sensitive file
+589,U10,2025-12-27 07:07:00,7,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,6,0.1338475957790106,0,LOW,Access outside office hours; Repeated access to sensitive file
+593,U10,2025-12-27 07:08:00,7,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,7,0.0889920828338332,0,LOW,Access outside office hours; Repeated access to sensitive file
+579,U10,2025-12-27 08:00:00,8,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+596,U10,2025-12-27 08:41:00,8,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,1,0.2183723170251854,0,LOW,Access outside office hours; Repeated access to sensitive file
+577,U10,2025-12-27 08:55:00,8,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,2,0.197597010548959,0,LOW,Access outside office hours; Repeated access to sensitive file
+574,U10,2025-12-27 09:10:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,0,29,2,0.083795054027818,0,LOW,Repeated access to sensitive file
+600,U10,2025-12-27 09:53:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,20,2,0.1226890055428768,0,LOW,Repeated access to sensitive file
+584,U10,2025-12-27 09:58:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,0,29,2,0.083795054027818,0,LOW,Repeated access to sensitive file
+573,U10,2025-12-27 09:59:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,0,17,3,0.0524621221642609,0,LOW,Repeated access to sensitive file
+576,U10,2025-12-27 10:08:00,10,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,20,4,0.0884355435074388,0,LOW,Repeated access to sensitive file
+585,U10,2025-12-27 23:56:00,23,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,0,0.1707933529060254,0,LOW,Access outside office hours; Repeated access to sensitive file
+884,U10,2025-12-28 01:57:00,1,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,0,0.1707933529060254,0,LOW,Access outside office hours; Repeated access to sensitive file
+871,U10,2025-12-28 02:26:00,2,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,1,0.2183723170251854,0,LOW,Access outside office hours; Repeated access to sensitive file
+899,U10,2025-12-28 02:27:00,2,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,2,0.197597010548959,0,LOW,Access outside office hours; Repeated access to sensitive file
+876,U10,2025-12-28 02:31:00,2,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,3,0.2105973936296603,0,LOW,Access outside office hours; Repeated access to sensitive file
+897,U10,2025-12-28 03:01:00,3,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,3,0.2105973936296603,0,LOW,Access outside office hours; Repeated access to sensitive file
+885,U10,2025-12-28 03:05:00,3,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,4,0.2275834248468377,0,LOW,Access outside office hours; Repeated access to sensitive file
+881,U10,2025-12-28 03:06:00,3,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,5,0.1989291942242196,0,LOW,Access outside office hours; Repeated access to sensitive file
+888,U10,2025-12-28 03:38:00,3,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+883,U10,2025-12-28 03:57:00,3,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+890,U10,2025-12-28 04:06:00,4,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+882,U10,2025-12-28 04:35:00,4,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+900,U10,2025-12-28 04:49:00,4,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+879,U10,2025-12-28 04:51:00,4,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+874,U10,2025-12-28 05:33:00,5,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,3,0.2105973936296603,0,LOW,Access outside office hours; Repeated access to sensitive file
+872,U10,2025-12-28 05:43:00,5,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+873,U10,2025-12-28 06:34:00,6,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,24,1,0.2183723170251854,0,LOW,Access outside office hours; Repeated access to sensitive file
+889,U10,2025-12-28 06:59:00,6,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,1,0.1712918123387334,0,LOW,Access outside office hours; Repeated access to sensitive file
+886,U10,2025-12-28 07:45:00,7,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+898,U10,2025-12-28 07:53:00,7,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+895,U10,2025-12-28 07:58:00,7,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+878,U10,2025-12-28 08:21:00,8,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,3,0.2105973936296603,0,LOW,Access outside office hours; Repeated access to sensitive file
+877,U10,2025-12-28 08:40:00,8,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,17,4,0.1749121652839881,0,LOW,Access outside office hours; Repeated access to sensitive file
+887,U10,2025-12-28 08:44:00,8,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,29,5,0.1765508520564765,0,LOW,Access outside office hours; Repeated access to sensitive file
+896,U10,2025-12-28 09:08:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,24,3,0.1176647843598882,0,LOW,Repeated access to sensitive file
+893,U10,2025-12-28 09:53:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,0,29,1,0.0546819780068583,0,LOW,Repeated access to sensitive file
+894,U10,2025-12-28 09:53:00,9,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,20,2,0.1226890055428768,0,LOW,Repeated access to sensitive file
+891,U10,2025-12-28 10:05:00,10,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,0,17,3,0.0524621221642609,0,LOW,Repeated access to sensitive file
+892,U10,2025-12-28 10:13:00,10,192.168.0.45,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,20,3,0.1146022745849121,0,LOW,Repeated access to sensitive file
+880,U10,2025-12-28 10:21:00,10,192.168.0.45,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,0,17,4,0.0347643006414661,0,LOW,Repeated access to sensitive file
+875,U10,2025-12-28 10:23:00,10,192.168.0.45,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,0,29,5,0.0475478834292203,0,LOW,Repeated access to sensitive file
+32,U2,2025-12-26 01:53:00,1,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,0,0.0412161522560946,0,LOW,Access outside office hours; Repeated access to sensitive file
+39,U2,2025-12-26 01:54:00,1,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+48,U2,2025-12-26 01:54:00,1,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,2,0.1861735456223355,0,LOW,Access outside office hours; Repeated access to sensitive file
+51,U2,2025-12-26 02:00:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,3,0.1073913399242606,0,LOW,Access outside office hours; Repeated access to sensitive file
+49,U2,2025-12-26 02:14:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+56,U2,2025-12-26 02:29:00,2,33.116.133.71,Linux-Workstation,Bangalore,file_access,design.pdf,1,0,1,27,5,-0.0148572586294531,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+47,U2,2025-12-26 02:31:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,6,0.1215642426067066,0,LOW,Access outside office hours; Repeated access to sensitive file
+50,U2,2025-12-26 02:46:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,7,0.0514619544484934,0,LOW,Access outside office hours; Repeated access to sensitive file
+54,U2,2025-12-26 02:55:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,5,0.1701960061508569,0,LOW,Access outside office hours; Repeated access to sensitive file
+42,U2,2025-12-26 03:08:00,3,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,5,0.1989291942242196,0,LOW,Access outside office hours; Repeated access to sensitive file
+38,U2,2025-12-26 03:18:00,3,53.33.73.97,Linux-Workstation,Bangalore,file_access,design.pdf,1,0,1,27,5,-0.0148572586294531,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+41,U2,2025-12-26 03:57:00,3,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+40,U2,2025-12-26 05:07:00,5,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,0,0.0412161522560946,0,LOW,Access outside office hours; Repeated access to sensitive file
+45,U2,2025-12-26 05:27:00,5,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,1,0.098362428553403,0,LOW,Access outside office hours; Repeated access to sensitive file
+37,U2,2025-12-26 05:44:00,5,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+31,U2,2025-12-26 06:05:00,6,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+53,U2,2025-12-26 06:27:00,6,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+36,U2,2025-12-26 06:43:00,6,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+55,U2,2025-12-26 07:04:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+60,U2,2025-12-26 07:15:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,3,0.1073913399242606,0,LOW,Access outside office hours; Repeated access to sensitive file
+44,U2,2025-12-26 07:35:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+34,U2,2025-12-26 07:53:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+43,U2,2025-12-26 08:12:00,8,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+46,U2,2025-12-26 09:05:00,9,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,0,13,1,0.0025797225222811,0,LOW,Repeated access to sensitive file
+59,U2,2025-12-26 09:33:00,9,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,27,1,0.0823282011322399,0,LOW,Repeated access to sensitive file
+57,U2,2025-12-26 09:34:00,9,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,27,2,0.1139705893068508,0,LOW,Repeated access to sensitive file
+33,U2,2025-12-26 10:21:00,10,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,27,2,0.1139705893068508,0,LOW,Repeated access to sensitive file
+35,U2,2025-12-26 10:21:00,10,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,20,3,0.1146022745849121,0,LOW,Repeated access to sensitive file
+58,U2,2025-12-26 10:21:00,10,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,20,4,0.0884355435074388,0,LOW,Repeated access to sensitive file
+52,U2,2025-12-26 23:15:00,23,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,0,0.091754436576066,0,LOW,Access outside office hours; Repeated access to sensitive file
+349,U2,2025-12-27 01:59:00,1,47.115.102.247,Linux-Workstation,Bangalore,file_access,payroll.xlsx,1,0,1,30,0,-0.0491317703203606,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+350,U2,2025-12-27 02:01:00,2,78.210.95.5,Linux-Workstation,Bangalore,file_access,report.docx,1,0,1,20,1,-0.0129891823078319,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+358,U2,2025-12-27 02:27:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+351,U2,2025-12-27 02:34:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+345,U2,2025-12-27 02:37:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,4,0.1738648850898753,0,LOW,Access outside office hours; Repeated access to sensitive file
+337,U2,2025-12-27 02:41:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,5,0.1989291942242196,0,LOW,Access outside office hours; Repeated access to sensitive file
+357,U2,2025-12-27 02:41:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,6,0.1215642426067066,0,LOW,Access outside office hours; Repeated access to sensitive file
+336,U2,2025-12-27 03:01:00,3,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,6,0.1215642426067066,0,LOW,Access outside office hours; Repeated access to sensitive file
+331,U2,2025-12-27 03:40:00,3,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,3,0.1073913399242606,0,LOW,Access outside office hours; Repeated access to sensitive file
+332,U2,2025-12-27 03:55:00,3,80.10.138.18,Linux-Workstation,Bangalore,file_access,design.pdf,1,0,1,27,2,0.0219788819751153,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+355,U2,2025-12-27 03:57:00,3,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+340,U2,2025-12-27 04:03:00,4,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+360,U2,2025-12-27 04:04:00,4,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,4,0.1738648850898753,0,LOW,Access outside office hours; Repeated access to sensitive file
+343,U2,2025-12-27 04:15:00,4,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,5,0.1701960061508569,0,LOW,Access outside office hours; Repeated access to sensitive file
+335,U2,2025-12-27 04:24:00,4,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,6,0.1565343779881863,0,LOW,Access outside office hours; Repeated access to sensitive file
+339,U2,2025-12-27 04:40:00,4,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,7,0.0514619544484934,0,LOW,Access outside office hours; Repeated access to sensitive file
+338,U2,2025-12-27 05:23:00,5,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,2,0.1861735456223355,0,LOW,Access outside office hours; Repeated access to sensitive file
+344,U2,2025-12-27 05:32:00,5,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+352,U2,2025-12-27 06:12:00,6,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+346,U2,2025-12-27 06:38:00,6,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,1,0.098362428553403,0,LOW,Access outside office hours; Repeated access to sensitive file
+348,U2,2025-12-27 07:19:00,7,192.168.1.90,Windows-Laptop,Bangalore,file_access,design.pdf,0,1,1,27,1,-0.0499529311179144,1,LOW,New device detected; Access outside office hours; Repeated access to sensitive file
+354,U2,2025-12-27 07:33:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+353,U2,2025-12-27 07:36:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+333,U2,2025-12-27 07:59:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+334,U2,2025-12-27 08:23:00,8,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+347,U2,2025-12-27 08:52:00,8,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,2,0.1861735456223355,0,LOW,Access outside office hours; Repeated access to sensitive file
+341,U2,2025-12-27 08:57:00,8,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,3,0.1073913399242606,0,LOW,Access outside office hours; Repeated access to sensitive file
+356,U2,2025-12-27 09:25:00,9,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,27,2,0.1139705893068508,0,LOW,Repeated access to sensitive file
+342,U2,2025-12-27 09:54:00,9,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,0,30,2,0.0707034342996917,0,LOW,Repeated access to sensitive file
+359,U2,2025-12-27 10:29:00,10,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,27,1,0.0823282011322399,0,LOW,Repeated access to sensitive file
+648,U2,2025-12-28 01:30:00,1,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,0,0.1586793886616821,0,LOW,Access outside office hours; Repeated access to sensitive file
+651,U2,2025-12-28 01:42:00,1,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,1,0.2055875184563163,0,LOW,Access outside office hours; Repeated access to sensitive file
+650,U2,2025-12-28 01:52:00,1,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+634,U2,2025-12-28 02:31:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+640,U2,2025-12-28 02:32:00,2,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+658,U2,2025-12-28 03:07:00,3,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,2,0.1861735456223355,0,LOW,Access outside office hours; Repeated access to sensitive file
+638,U2,2025-12-28 03:58:00,3,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,1,0.2055875184563163,0,LOW,Access outside office hours; Repeated access to sensitive file
+643,U2,2025-12-28 04:00:00,4,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,2,0.1861735456223355,0,LOW,Access outside office hours; Repeated access to sensitive file
+644,U2,2025-12-28 04:32:00,4,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+645,U2,2025-12-28 05:21:00,5,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,1,0.1531015495487706,0,LOW,Access outside office hours; Repeated access to sensitive file
+647,U2,2025-12-28 06:27:00,6,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,0,0.1491086882645588,0,LOW,Access outside office hours; Repeated access to sensitive file
+635,U2,2025-12-28 06:53:00,6,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,1,0.1531015495487706,0,LOW,Access outside office hours; Repeated access to sensitive file
+633,U2,2025-12-28 07:08:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+639,U2,2025-12-28 07:27:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,3,0.2305750025464955,0,LOW,Access outside office hours; Repeated access to sensitive file
+655,U2,2025-12-28 07:53:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,3,0.1073913399242606,0,LOW,Access outside office hours; Repeated access to sensitive file
+637,U2,2025-12-28 07:56:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+652,U2,2025-12-28 07:56:00,7,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,4,0.2099725605437896,0,LOW,Access outside office hours; Repeated access to sensitive file
+646,U2,2025-12-28 08:09:00,8,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,4,0.0845212916729736,0,LOW,Access outside office hours; Repeated access to sensitive file
+632,U2,2025-12-28 08:55:00,8,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,3,0.2305750025464955,0,LOW,Access outside office hours; Repeated access to sensitive file
+653,U2,2025-12-28 09:04:00,9,56.242.160.83,Linux-Workstation,Bangalore,file_access,design.pdf,1,0,0,27,2,-0.0590767646245895,1,MEDIUM,New IP address detected; Repeated access to sensitive file
+636,U2,2025-12-28 09:09:00,9,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,27,3,0.1009717986613257,0,LOW,Repeated access to sensitive file
+656,U2,2025-12-28 09:14:00,9,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,0,30,3,0.0637677824695112,0,LOW,Repeated access to sensitive file
+649,U2,2025-12-28 09:20:00,9,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,20,4,0.0884355435074388,0,LOW,Repeated access to sensitive file
+642,U2,2025-12-28 09:46:00,9,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,20,5,0.0632845845212124,0,LOW,Repeated access to sensitive file
+631,U2,2025-12-28 10:15:00,10,192.168.1.90,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,20,2,0.1226890055428768,0,LOW,Repeated access to sensitive file
+660,U2,2025-12-28 10:27:00,10,192.168.1.90,MacBook,Bangalore,file_access,design.pdf,0,1,0,27,2,-0.0605004776613197,1,MEDIUM,New device detected; Repeated access to sensitive file
+654,U2,2025-12-28 22:03:00,22,192.168.1.90,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,27,0,0.1491086882645588,0,LOW,Access outside office hours; Repeated access to sensitive file
+659,U2,2025-12-28 22:29:00,22,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,1,0.098362428553403,0,LOW,Access outside office hours; Repeated access to sensitive file
+657,U2,2025-12-28 22:57:00,22,192.168.1.90,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,30,2,0.1861735456223355,0,LOW,Access outside office hours; Repeated access to sensitive file
+641,U2,2025-12-28 23:41:00,23,192.168.1.90,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,13,1,0.098362428553403,0,LOW,Access outside office hours; Repeated access to sensitive file
+79,U3,2025-12-26 01:26:00,1,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,0,0.1736533829261376,0,LOW,Access outside office hours; Repeated access to sensitive file
+67,U3,2025-12-26 02:01:00,2,48.199.86.78,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,1,0,1,27,1,0.0017142599987652,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+86,U3,2025-12-26 02:52:00,2,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,1,0.2242705164320653,0,LOW,Access outside office hours; Repeated access to sensitive file
+88,U3,2025-12-26 02:56:00,2,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+77,U3,2025-12-26 03:09:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+61,U3,2025-12-26 03:12:00,3,192.168.0.208,MacBook,Hyderabad,file_access,design.pdf,0,1,1,23,3,-0.0274166902574964,1,LOW,New device detected; Access outside office hours; Repeated access to sensitive file
+84,U3,2025-12-26 03:14:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,4,0.1749121652839881,0,LOW,Access outside office hours; Repeated access to sensitive file
+62,U3,2025-12-26 03:31:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+90,U3,2025-12-26 03:43:00,3,70.50.31.11,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,1,0,1,27,6,-0.0260025477355301,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+75,U3,2025-12-26 03:45:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,7,0.0786195782320834,0,LOW,Access outside office hours; Repeated access to sensitive file
+87,U3,2025-12-26 03:52:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,8,0.0124412766795581,0,LOW,Access outside office hours; Repeated access to sensitive file
+66,U3,2025-12-26 03:54:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,8,0.0319993439777397,0,LOW,Access outside office hours; Repeated access to sensitive file
+65,U3,2025-12-26 04:47:00,4,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+69,U3,2025-12-26 05:13:00,5,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,1,0.1671206444474879,0,LOW,Access outside office hours; Repeated access to sensitive file
+85,U3,2025-12-26 05:16:00,5,51.232.95.86,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,1,0,1,27,2,0.0219788819751153,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+82,U3,2025-12-26 05:48:00,5,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+76,U3,2025-12-26 06:16:00,6,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+80,U3,2025-12-26 06:21:00,6,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+74,U3,2025-12-26 06:25:00,6,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+70,U3,2025-12-26 06:32:00,6,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+72,U3,2025-12-26 07:09:00,7,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+64,U3,2025-12-26 07:56:00,7,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,1,0.2055875184563163,0,LOW,Access outside office hours; Repeated access to sensitive file
+71,U3,2025-12-26 08:02:00,8,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+73,U3,2025-12-26 08:09:00,8,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+63,U3,2025-12-26 08:43:00,8,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+83,U3,2025-12-26 08:58:00,8,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+78,U3,2025-12-26 09:13:00,9,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,0,17,2,0.0702712724034824,0,LOW,Repeated access to sensitive file
+68,U3,2025-12-26 09:49:00,9,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,0,23,2,0.1280266664279038,0,LOW,Repeated access to sensitive file
+81,U3,2025-12-26 09:57:00,9,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,0,23,3,0.1215990082667147,0,LOW,Repeated access to sensitive file
+89,U3,2025-12-26 09:57:00,9,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,0,23,4,0.1047101516850536,0,LOW,Repeated access to sensitive file
+387,U3,2025-12-27 01:31:00,1,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,0,0.1736533829261376,0,LOW,Access outside office hours; Repeated access to sensitive file
+388,U3,2025-12-27 01:37:00,1,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,1,0.2242705164320653,0,LOW,Access outside office hours; Repeated access to sensitive file
+370,U3,2025-12-27 01:44:00,1,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+377,U3,2025-12-27 01:46:00,1,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+376,U3,2025-12-27 02:23:00,2,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+364,U3,2025-12-27 02:30:00,2,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,5,0.1922601386646418,0,LOW,Access outside office hours; Repeated access to sensitive file
+382,U3,2025-12-27 02:39:00,2,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,4,0.2099725605437896,0,LOW,Access outside office hours; Repeated access to sensitive file
+384,U3,2025-12-27 03:10:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+363,U3,2025-12-27 03:40:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,1,0.2055875184563163,0,LOW,Access outside office hours; Repeated access to sensitive file
+372,U3,2025-12-27 03:59:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+380,U3,2025-12-27 04:19:00,4,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+379,U3,2025-12-27 04:36:00,4,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,3,0.2305750025464955,0,LOW,Access outside office hours; Repeated access to sensitive file
+385,U3,2025-12-27 04:59:00,4,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+369,U3,2025-12-27 05:35:00,5,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+366,U3,2025-12-27 05:42:00,5,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+361,U3,2025-12-27 06:03:00,6,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+365,U3,2025-12-27 06:34:00,6,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+378,U3,2025-12-27 06:37:00,6,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,3,0.2031111114984601,0,LOW,Access outside office hours; Repeated access to sensitive file
+368,U3,2025-12-27 06:47:00,6,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,3,0.2305750025464955,0,LOW,Access outside office hours; Repeated access to sensitive file
+390,U3,2025-12-27 06:49:00,6,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+373,U3,2025-12-27 07:06:00,7,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+383,U3,2025-12-27 07:33:00,7,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,5,0.1922601386646418,0,LOW,Access outside office hours; Repeated access to sensitive file
+375,U3,2025-12-27 08:12:00,8,73.24.124.159,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,1,0,1,27,1,0.0017142599987652,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+362,U3,2025-12-27 08:35:00,8,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,1,0.2242705164320653,0,LOW,Access outside office hours; Repeated access to sensitive file
+386,U3,2025-12-27 09:06:00,9,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,0,27,2,0.1139705893068508,0,LOW,Repeated access to sensitive file
+367,U3,2025-12-27 09:11:00,9,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,0,27,3,0.1009717986613257,0,LOW,Repeated access to sensitive file
+374,U3,2025-12-27 09:20:00,9,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,0,23,3,0.1215990082667147,0,LOW,Repeated access to sensitive file
+389,U3,2025-12-27 09:24:00,9,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,0,23,4,0.1047101516850536,0,LOW,Repeated access to sensitive file
+371,U3,2025-12-27 09:26:00,9,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,0,23,5,0.0865997382194175,0,LOW,Repeated access to sensitive file
+381,U3,2025-12-27 23:51:00,23,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,0,0.1736533829261376,0,LOW,Access outside office hours; Repeated access to sensitive file
+688,U3,2025-12-28 01:36:00,1,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,0,0.1146397621005962,0,LOW,Access outside office hours; Repeated access to sensitive file
+687,U3,2025-12-28 01:37:00,1,192.168.0.208,MacBook,Hyderabad,file_access,design.pdf,0,0,1,23,1,0.2242705164320653,0,LOW,Access outside office hours; Repeated access to sensitive file
+684,U3,2025-12-28 02:05:00,2,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,2,0.1855036252725257,0,LOW,Access outside office hours; Repeated access to sensitive file
+674,U3,2025-12-28 02:06:00,2,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,3,0.2305750025464955,0,LOW,Access outside office hours; Repeated access to sensitive file
+670,U3,2025-12-28 02:49:00,2,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,2,0.1855036252725257,0,LOW,Access outside office hours; Repeated access to sensitive file
+672,U3,2025-12-28 03:25:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,1,0.2242705164320653,0,LOW,Access outside office hours; Repeated access to sensitive file
+661,U3,2025-12-28 03:32:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,2,0.1855036252725257,0,LOW,Access outside office hours; Repeated access to sensitive file
+666,U3,2025-12-28 03:34:00,3,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+673,U3,2025-12-28 04:42:00,4,192.168.0.208,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,1,1,23,0,-0.0623992745620841,1,MEDIUM,New device detected; Access outside office hours; Repeated access to sensitive file
+675,U3,2025-12-28 04:43:00,4,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,1,0.2242705164320653,0,LOW,Access outside office hours; Repeated access to sensitive file
+667,U3,2025-12-28 04:46:00,4,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+671,U3,2025-12-28 05:04:00,5,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+677,U3,2025-12-28 05:17:00,5,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,4,0.1749121652839881,0,LOW,Access outside office hours; Repeated access to sensitive file
+685,U3,2025-12-28 05:34:00,5,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+669,U3,2025-12-28 05:46:00,5,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+682,U3,2025-12-28 05:53:00,5,192.168.0.208,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+681,U3,2025-12-28 05:58:00,5,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+689,U3,2025-12-28 06:02:00,6,63.248.53.15,Linux-Workstation,Hyderabad,file_access,report.docx,1,0,1,17,6,-0.0509056721957374,1,MEDIUM,New IP address detected; Access outside office hours; Repeated access to sensitive file
+683,U3,2025-12-28 06:23:00,6,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+686,U3,2025-12-28 06:50:00,6,192.168.0.208,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,27,4,0.2099725605437896,0,LOW,Access outside office hours; Repeated access to sensitive file
+680,U3,2025-12-28 07:14:00,7,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,2,0.2222141626147961,0,LOW,Access outside office hours; Repeated access to sensitive file
+678,U3,2025-12-28 07:20:00,7,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,3,0.2305750025464955,0,LOW,Access outside office hours; Repeated access to sensitive file
+668,U3,2025-12-28 07:24:00,7,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,3,0.2305750025464955,0,LOW,Access outside office hours; Repeated access to sensitive file
+662,U3,2025-12-28 07:37:00,7,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,4,0.2099725605437896,0,LOW,Access outside office hours; Repeated access to sensitive file
+679,U3,2025-12-28 07:38:00,7,192.168.0.208,Linux-Workstation,Hyderabad,file_access,design.pdf,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+690,U3,2025-12-28 07:42:00,7,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,6,0.1503427556690011,0,LOW,Access outside office hours; Repeated access to sensitive file
+665,U3,2025-12-28 08:03:00,8,56.7.213.33,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,1,0,1,27,6,-0.0260025477355301,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+663,U3,2025-12-28 08:08:00,8,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,1,17,7,0.0395213845556473,0,LOW,Access outside office hours; Repeated access to sensitive file
+664,U3,2025-12-28 09:32:00,9,192.168.0.208,Linux-Workstation,Hyderabad,file_access,report.docx,0,0,0,17,0,-0.0031025598011904,1,LOW,Repeated access to sensitive file
+676,U3,2025-12-28 23:12:00,23,192.168.0.208,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,27,0,0.1491086882645588,0,LOW,Access outside office hours; Repeated access to sensitive file
+98,U4,2025-12-26 01:00:00,1,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,0,0.1738781721919158,0,LOW,Access outside office hours; Repeated access to sensitive file
+108,U4,2025-12-26 01:30:00,1,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+116,U4,2025-12-26 01:30:00,1,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+119,U4,2025-12-26 01:32:00,1,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+120,U4,2025-12-26 01:41:00,1,74.42.173.235,MacBook,Bangalore,file_access,design.pdf,1,0,1,26,4,0.0040475956017017,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+93,U4,2025-12-26 01:46:00,1,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+96,U4,2025-12-26 02:13:00,2,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,5,0.202985523964385,0,LOW,Access outside office hours; Repeated access to sensitive file
+115,U4,2025-12-26 02:22:00,2,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,6,0.1659078000358962,0,LOW,Access outside office hours; Repeated access to sensitive file
+103,U4,2025-12-26 02:32:00,2,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+92,U4,2025-12-26 02:47:00,2,192.168.0.112,Linux-Workstation,Bangalore,file_access,design.pdf,0,1,1,26,3,-0.0327560158818991,1,LOW,New device detected; Access outside office hours; Repeated access to sensitive file
+107,U4,2025-12-26 02:50:00,2,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+104,U4,2025-12-26 04:01:00,4,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,0,0.1614999571015668,0,LOW,Access outside office hours; Repeated access to sensitive file
+118,U4,2025-12-26 04:14:00,4,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,1,0.2193812732742494,0,LOW,Access outside office hours; Repeated access to sensitive file
+106,U4,2025-12-26 04:21:00,4,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,2,0.2211564000387286,0,LOW,Access outside office hours; Repeated access to sensitive file
+113,U4,2025-12-26 04:35:00,4,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+95,U4,2025-12-26 05:17:00,5,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+99,U4,2025-12-26 05:19:00,5,43.216.72.151,MacBook,Bangalore,file_access,source_code.zip,1,0,1,19,3,0.0032946342706252,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+100,U4,2025-12-26 06:10:00,6,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+97,U4,2025-12-26 06:13:00,6,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+111,U4,2025-12-26 06:24:00,6,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+110,U4,2025-12-26 06:45:00,6,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,3,0.228071623580094,0,LOW,Access outside office hours; Repeated access to sensitive file
+117,U4,2025-12-26 06:57:00,6,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+94,U4,2025-12-26 07:23:00,7,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+101,U4,2025-12-26 07:36:00,7,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+114,U4,2025-12-26 08:01:00,8,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+105,U4,2025-12-26 08:08:00,8,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+112,U4,2025-12-26 08:44:00,8,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+109,U4,2025-12-26 08:55:00,8,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+91,U4,2025-12-26 10:12:00,10,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,0,23,0,0.0412177340326066,0,LOW,Repeated access to sensitive file
+102,U4,2025-12-26 22:37:00,22,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,0,0.1738781721919158,0,LOW,Access outside office hours; Repeated access to sensitive file
+409,U4,2025-12-27 01:47:00,1,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,0,0.1459208616997939,0,LOW,Access outside office hours; Repeated access to sensitive file
+414,U4,2025-12-27 02:07:00,2,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+411,U4,2025-12-27 02:29:00,2,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,2,0.2211564000387286,0,LOW,Access outside office hours; Repeated access to sensitive file
+410,U4,2025-12-27 02:34:00,2,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+393,U4,2025-12-27 02:55:00,2,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,3,0.228071623580094,0,LOW,Access outside office hours; Repeated access to sensitive file
+412,U4,2025-12-27 02:56:00,2,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+398,U4,2025-12-27 03:11:00,3,74.136.47.56,MacBook,Bangalore,file_access,payroll.xlsx,1,0,1,23,4,0.0041949961453551,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+407,U4,2025-12-27 03:13:00,3,68.76.240.200,MacBook,Bangalore,file_access,payroll.xlsx,1,0,1,23,5,-0.0126099256652706,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+399,U4,2025-12-27 03:32:00,3,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+394,U4,2025-12-27 03:36:00,3,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+397,U4,2025-12-27 03:38:00,3,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,6,0.1704190226646334,0,LOW,Access outside office hours; Repeated access to sensitive file
+416,U4,2025-12-27 03:56:00,3,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,6,0.1659078000358962,0,LOW,Access outside office hours; Repeated access to sensitive file
+406,U4,2025-12-27 04:11:00,4,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,6,0.1478091169848325,0,LOW,Access outside office hours; Repeated access to sensitive file
+415,U4,2025-12-27 04:19:00,4,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,5,0.202985523964385,0,LOW,Access outside office hours; Repeated access to sensitive file
+400,U4,2025-12-27 04:20:00,4,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,6,0.1704190226646334,0,LOW,Access outside office hours; Repeated access to sensitive file
+420,U4,2025-12-27 04:30:00,4,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,7,0.0923684454787306,0,LOW,Access outside office hours; Repeated access to sensitive file
+418,U4,2025-12-27 05:02:00,5,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+419,U4,2025-12-27 05:34:00,5,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,1,0.1990781451726503,0,LOW,Access outside office hours; Repeated access to sensitive file
+392,U4,2025-12-27 05:40:00,5,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+417,U4,2025-12-27 05:41:00,5,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+395,U4,2025-12-27 06:52:00,6,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,0,0.1614999571015668,0,LOW,Access outside office hours; Repeated access to sensitive file
+391,U4,2025-12-27 07:06:00,7,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,1,0.1990781451726503,0,LOW,Access outside office hours; Repeated access to sensitive file
+413,U4,2025-12-27 07:24:00,7,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+396,U4,2025-12-27 07:53:00,7,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+403,U4,2025-12-27 08:17:00,8,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+408,U4,2025-12-27 08:56:00,8,63.217.140.73,MacBook,Bangalore,file_access,report.docx,1,0,1,22,1,0.0001632926211152,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+405,U4,2025-12-27 09:43:00,9,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,0,22,1,0.1019267214938897,0,LOW,Repeated access to sensitive file
+401,U4,2025-12-27 10:01:00,10,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,0,19,1,0.0768347783160801,0,LOW,Repeated access to sensitive file
+402,U4,2025-12-27 10:19:00,10,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,0,23,2,0.1280266664279038,0,LOW,Repeated access to sensitive file
+404,U4,2025-12-27 23:28:00,23,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,0,0.1614999571015668,0,LOW,Access outside office hours; Repeated access to sensitive file
+691,U4,2025-12-28 01:42:00,1,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,0,0.1736533829261376,0,LOW,Access outside office hours; Repeated access to sensitive file
+711,U4,2025-12-28 02:15:00,2,44.105.163.41,MacBook,Bangalore,file_access,report.docx,1,0,1,22,1,0.0001632926211152,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+692,U4,2025-12-28 02:35:00,2,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+698,U4,2025-12-28 02:38:00,2,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,3,0.228071623580094,0,LOW,Access outside office hours; Repeated access to sensitive file
+693,U4,2025-12-28 02:41:00,2,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+720,U4,2025-12-28 02:50:00,2,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+713,U4,2025-12-28 02:57:00,2,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,5,0.181775099782373,0,LOW,Access outside office hours; Repeated access to sensitive file
+718,U4,2025-12-28 03:16:00,3,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,5,0.181775099782373,0,LOW,Access outside office hours; Repeated access to sensitive file
+701,U4,2025-12-28 03:20:00,3,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,6,0.1659078000358962,0,LOW,Access outside office hours; Repeated access to sensitive file
+699,U4,2025-12-28 03:28:00,3,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,7,0.0780670513261267,0,LOW,Access outside office hours; Repeated access to sensitive file
+719,U4,2025-12-28 03:32:00,3,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,8,0.0194735908670415,0,LOW,Access outside office hours; Repeated access to sensitive file
+707,U4,2025-12-28 04:10:00,4,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+694,U4,2025-12-28 04:18:00,4,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+705,U4,2025-12-28 04:48:00,4,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,2,0.2211564000387286,0,LOW,Access outside office hours; Repeated access to sensitive file
+709,U4,2025-12-28 05:22:00,5,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+697,U4,2025-12-28 06:03:00,6,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,1,0.1990781451726503,0,LOW,Access outside office hours; Repeated access to sensitive file
+715,U4,2025-12-28 06:03:00,6,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+706,U4,2025-12-28 06:23:00,6,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,1,19,2,0.2211564000387286,0,LOW,Access outside office hours; Repeated access to sensitive file
+702,U4,2025-12-28 06:30:00,6,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+714,U4,2025-12-28 07:26:00,7,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,23,1,0.2242705164320653,0,LOW,Access outside office hours; Repeated access to sensitive file
+696,U4,2025-12-28 08:29:00,8,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,0,0.1614999571015668,0,LOW,Access outside office hours; Repeated access to sensitive file
+716,U4,2025-12-28 08:55:00,8,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+703,U4,2025-12-28 09:05:00,9,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,0,22,2,0.1222104358138814,0,LOW,Repeated access to sensitive file
+717,U4,2025-12-28 09:05:00,9,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,0,26,3,0.1124188202010196,0,LOW,Repeated access to sensitive file
+704,U4,2025-12-28 09:32:00,9,192.168.0.112,MacBook,Bangalore,file_access,design.pdf,0,0,0,26,3,0.1124188202010196,0,LOW,Repeated access to sensitive file
+708,U4,2025-12-28 09:36:00,9,192.168.0.112,Windows-Laptop,Bangalore,file_access,source_code.zip,0,1,0,19,4,-0.0783725809092218,1,MEDIUM,New device detected; Repeated access to sensitive file
+712,U4,2025-12-28 09:46:00,9,192.168.0.112,MacBook,Bangalore,file_access,payroll.xlsx,0,0,0,23,5,0.0865997382194175,0,LOW,Repeated access to sensitive file
+700,U4,2025-12-28 10:12:00,10,192.168.0.112,MacBook,Bangalore,file_access,source_code.zip,0,0,0,19,3,0.0848777592628063,0,LOW,Repeated access to sensitive file
+695,U4,2025-12-28 10:15:00,10,60.148.156.204,MacBook,Bangalore,file_access,design.pdf,1,0,0,26,4,-0.0629932187544203,1,MEDIUM,New IP address detected; Repeated access to sensitive file
+710,U4,2025-12-28 10:26:00,10,192.168.0.112,MacBook,Bangalore,file_access,report.docx,0,0,0,22,5,0.0761147949365275,0,LOW,Repeated access to sensitive file
+138,U5,2025-12-26 01:11:00,1,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,0,0.1459208616997939,0,LOW,Access outside office hours; Repeated access to sensitive file
+145,U5,2025-12-26 02:09:00,2,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,1,0.1990781451726503,0,LOW,Access outside office hours; Repeated access to sensitive file
+129,U5,2025-12-26 02:24:00,2,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,1,0.209565909519223,0,LOW,Access outside office hours; Repeated access to sensitive file
+137,U5,2025-12-26 02:24:00,2,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+150,U5,2025-12-26 02:35:00,2,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,3,0.2306562772923335,0,LOW,Access outside office hours; Repeated access to sensitive file
+125,U5,2025-12-26 02:45:00,2,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+128,U5,2025-12-26 02:53:00,2,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,5,0.1929608155095657,0,LOW,Access outside office hours; Repeated access to sensitive file
+136,U5,2025-12-26 03:11:00,3,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,5,0.181775099782373,0,LOW,Access outside office hours; Repeated access to sensitive file
+148,U5,2025-12-26 03:18:00,3,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,6,0.1565343779881863,0,LOW,Access outside office hours; Repeated access to sensitive file
+132,U5,2025-12-26 03:20:00,3,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,7,0.0780670513261267,0,LOW,Access outside office hours; Repeated access to sensitive file
+133,U5,2025-12-26 03:29:00,3,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,6,0.1478091169848325,0,LOW,Access outside office hours; Repeated access to sensitive file
+135,U5,2025-12-26 03:50:00,3,192.168.1.242,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,1,1,26,5,-0.0488631016366387,1,LOW,New device detected; Access outside office hours; Repeated access to sensitive file
+142,U5,2025-12-26 03:54:00,3,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,5,0.1989291942242196,0,LOW,Access outside office hours; Repeated access to sensitive file
+122,U5,2025-12-26 04:18:00,4,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,5,0.202985523964385,0,LOW,Access outside office hours; Repeated access to sensitive file
+134,U5,2025-12-26 04:56:00,4,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+143,U5,2025-12-26 05:17:00,5,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+140,U5,2025-12-26 05:29:00,5,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,2,0.2211564000387286,0,LOW,Access outside office hours; Repeated access to sensitive file
+123,U5,2025-12-26 05:58:00,5,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+131,U5,2025-12-26 06:22:00,6,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+121,U5,2025-12-26 06:24:00,6,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,3,0.2306562772923335,0,LOW,Access outside office hours; Repeated access to sensitive file
+127,U5,2025-12-26 06:37:00,6,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+126,U5,2025-12-26 07:02:00,7,73.239.108.14,MacBook,Hyderabad,file_access,source_code.zip,1,0,1,19,3,0.0032946342706252,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+149,U5,2025-12-26 07:10:00,7,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+146,U5,2025-12-26 07:33:00,7,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+147,U5,2025-12-26 07:53:00,7,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,3,0.2306562772923335,0,LOW,Access outside office hours; Repeated access to sensitive file
+139,U5,2025-12-26 08:00:00,8,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,4,0.2112237512755325,0,LOW,Access outside office hours; Repeated access to sensitive file
+130,U5,2025-12-26 09:03:00,9,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,0,26,0,0.0386125564289886,0,LOW,Repeated access to sensitive file
+141,U5,2025-12-26 09:09:00,9,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,0,20,1,0.0948744403611596,0,LOW,Repeated access to sensitive file
+144,U5,2025-12-26 09:10:00,9,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,0,19,2,0.1038067625658178,0,LOW,Repeated access to sensitive file
+124,U5,2025-12-26 10:06:00,10,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,0,25,2,0.1195697530326412,0,LOW,Repeated access to sensitive file
+430,U5,2025-12-27 01:39:00,1,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,0,0.1580230397239323,0,LOW,Access outside office hours; Repeated access to sensitive file
+425,U5,2025-12-27 02:04:00,2,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+427,U5,2025-12-27 02:04:00,2,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+426,U5,2025-12-27 02:26:00,2,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+450,U5,2025-12-27 02:50:00,2,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+446,U5,2025-12-27 02:51:00,2,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+431,U5,2025-12-27 02:54:00,2,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,5,0.202985523964385,0,LOW,Access outside office hours; Repeated access to sensitive file
+422,U5,2025-12-27 03:05:00,3,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+421,U5,2025-12-27 03:59:00,3,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+435,U5,2025-12-27 04:05:00,4,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,2,0.2251097899237624,0,LOW,Access outside office hours; Repeated access to sensitive file
+439,U5,2025-12-27 04:05:00,4,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+424,U5,2025-12-27 04:08:00,4,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,3,0.228071623580094,0,LOW,Access outside office hours; Repeated access to sensitive file
+441,U5,2025-12-27 04:08:00,4,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,4,0.2143931602829193,0,LOW,Access outside office hours; Repeated access to sensitive file
+444,U5,2025-12-27 04:09:00,4,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,5,0.181775099782373,0,LOW,Access outside office hours; Repeated access to sensitive file
+423,U5,2025-12-27 04:16:00,4,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,6,0.1478091169848325,0,LOW,Access outside office hours; Repeated access to sensitive file
+448,U5,2025-12-27 04:20:00,4,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,7,0.0851185019544468,0,LOW,Access outside office hours; Repeated access to sensitive file
+437,U5,2025-12-27 04:39:00,4,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,8,0.0235957771980521,0,LOW,Access outside office hours; Repeated access to sensitive file
+433,U5,2025-12-27 04:46:00,4,61.48.207.59,MacBook,Hyderabad,file_access,design.pdf,1,0,1,20,9,-0.0846899404100317,1,MEDIUM,New IP address detected; Access outside office hours; Repeated access to sensitive file
+449,U5,2025-12-27 05:01:00,5,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,9,0.0142231816667334,0,LOW,Access outside office hours; Repeated access to sensitive file
+432,U5,2025-12-27 05:15:00,5,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,5,0.181775099782373,0,LOW,Access outside office hours; Repeated access to sensitive file
+440,U5,2025-12-27 05:18:00,5,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,5,0.202985523964385,0,LOW,Access outside office hours; Repeated access to sensitive file
+445,U5,2025-12-27 05:47:00,5,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,3,0.2306562772923335,0,LOW,Access outside office hours; Repeated access to sensitive file
+434,U5,2025-12-27 06:15:00,6,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+442,U5,2025-12-27 07:13:00,7,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+438,U5,2025-12-27 07:23:00,7,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+428,U5,2025-12-27 07:34:00,7,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,2,0.2211564000387286,0,LOW,Access outside office hours; Repeated access to sensitive file
+436,U5,2025-12-27 08:16:00,8,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,2,0.2251097899237624,0,LOW,Access outside office hours; Repeated access to sensitive file
+447,U5,2025-12-27 08:22:00,8,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,3,0.2306562772923335,0,LOW,Access outside office hours; Repeated access to sensitive file
+429,U5,2025-12-27 09:47:00,9,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,0,19,0,0.0129234918461675,0,LOW,Repeated access to sensitive file
+443,U5,2025-12-27 09:50:00,9,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,0,25,1,0.0960335918691779,0,LOW,Repeated access to sensitive file
+735,U5,2025-12-28 00:45:00,0,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,0,0.1580230397239323,0,LOW,Access outside office hours; Repeated access to sensitive file
+728,U5,2025-12-28 01:44:00,1,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,1,0.209565909519223,0,LOW,Access outside office hours; Repeated access to sensitive file
+746,U5,2025-12-28 01:50:00,1,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+727,U5,2025-12-28 01:54:00,1,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,2,0.2211564000387286,0,LOW,Access outside office hours; Repeated access to sensitive file
+741,U5,2025-12-28 01:54:00,1,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+738,U5,2025-12-28 02:22:00,2,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,4,0.2112237512755325,0,LOW,Access outside office hours; Repeated access to sensitive file
+736,U5,2025-12-28 02:24:00,2,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,5,0.1929608155095657,0,LOW,Access outside office hours; Repeated access to sensitive file
+722,U5,2025-12-28 02:31:00,2,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,6,0.1629726173050666,0,LOW,Access outside office hours; Repeated access to sensitive file
+724,U5,2025-12-28 02:36:00,2,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,7,0.0923684454787306,0,LOW,Access outside office hours; Repeated access to sensitive file
+729,U5,2025-12-28 02:49:00,2,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,7,0.0780670513261267,0,LOW,Access outside office hours; Repeated access to sensitive file
+744,U5,2025-12-28 02:50:00,2,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,8,0.0205881030476358,0,LOW,Access outside office hours; Repeated access to sensitive file
+723,U5,2025-12-28 03:36:00,3,78.133.225.99,MacBook,Hyderabad,file_access,payroll.xlsx,1,0,1,26,3,0.028736708290852,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+726,U5,2025-12-28 04:00:00,4,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,1,0.209565909519223,0,LOW,Access outside office hours; Repeated access to sensitive file
+743,U5,2025-12-28 04:43:00,4,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,1,0.209565909519223,0,LOW,Access outside office hours; Repeated access to sensitive file
+739,U5,2025-12-28 04:47:00,4,192.168.1.242,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,19,2,0.2211564000387286,0,LOW,Access outside office hours; Repeated access to sensitive file
+733,U5,2025-12-28 04:49:00,4,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,3,0.2306562772923335,0,LOW,Access outside office hours; Repeated access to sensitive file
+732,U5,2025-12-28 05:01:00,5,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+747,U5,2025-12-28 05:12:00,5,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,4,0.2143931602829193,0,LOW,Access outside office hours; Repeated access to sensitive file
+745,U5,2025-12-28 05:52:00,5,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+721,U5,2025-12-28 06:11:00,6,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,1,25,2,0.2251097899237624,0,LOW,Access outside office hours; Repeated access to sensitive file
+742,U5,2025-12-28 06:45:00,6,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+740,U5,2025-12-28 07:07:00,7,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+734,U5,2025-12-28 07:41:00,7,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+748,U5,2025-12-28 08:05:00,8,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+731,U5,2025-12-28 08:59:00,8,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+750,U5,2025-12-28 09:07:00,9,192.168.1.242,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,0,26,1,0.0962675390521994,0,LOW,Repeated access to sensitive file
+730,U5,2025-12-28 09:08:00,9,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,0,20,2,0.1226890055428768,0,LOW,Repeated access to sensitive file
+749,U5,2025-12-28 10:11:00,10,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,0,25,0,0.0403793027827574,0,LOW,Repeated access to sensitive file
+725,U5,2025-12-28 10:28:00,10,192.168.1.242,MacBook,Hyderabad,file_access,report.docx,0,0,0,25,1,0.0960335918691779,0,LOW,Repeated access to sensitive file
+737,U5,2025-12-28 23:54:00,23,192.168.1.242,MacBook,Hyderabad,file_access,design.pdf,0,0,1,20,0,0.1586793886616821,0,LOW,Access outside office hours; Repeated access to sensitive file
+172,U6,2025-12-26 01:43:00,1,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,1,13,0,0.0412161522560946,0,LOW,Access outside office hours; Repeated access to sensitive file
+151,U6,2025-12-26 02:19:00,2,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,1,13,1,0.098362428553403,0,LOW,Access outside office hours; Repeated access to sensitive file
+164,U6,2025-12-26 02:21:00,2,79.219.191.131,Windows-Laptop,Chennai,file_access,payroll.xlsx,1,0,1,26,2,0.0248322698624136,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+153,U6,2025-12-26 02:32:00,2,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+167,U6,2025-12-26 02:59:00,2,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+160,U6,2025-12-26 03:27:00,3,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+154,U6,2025-12-26 03:47:00,3,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,2,0.1861735456223355,0,LOW,Access outside office hours; Repeated access to sensitive file
+152,U6,2025-12-26 04:06:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+163,U6,2025-12-26 04:25:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+165,U6,2025-12-26 04:25:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,4,0.1738648850898753,0,LOW,Access outside office hours; Repeated access to sensitive file
+171,U6,2025-12-26 04:49:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+180,U6,2025-12-26 05:25:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+155,U6,2025-12-26 05:30:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+159,U6,2025-12-26 05:30:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+158,U6,2025-12-26 06:36:00,6,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,0,0.1614999571015668,0,LOW,Access outside office hours; Repeated access to sensitive file
+166,U6,2025-12-26 06:37:00,6,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,1,13,1,0.098362428553403,0,LOW,Access outside office hours; Repeated access to sensitive file
+177,U6,2025-12-26 06:41:00,6,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,2,0.2319409885695964,0,LOW,Access outside office hours; Repeated access to sensitive file
+174,U6,2025-12-26 07:27:00,7,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+162,U6,2025-12-26 08:16:00,8,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,1,0.214388005258475,0,LOW,Access outside office hours; Repeated access to sensitive file
+175,U6,2025-12-26 08:20:00,8,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,2,0.2319409885695964,0,LOW,Access outside office hours; Repeated access to sensitive file
+179,U6,2025-12-26 08:57:00,8,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+173,U6,2025-12-26 09:03:00,9,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,0,26,3,0.1124188202010196,0,LOW,Repeated access to sensitive file
+169,U6,2025-12-26 09:26:00,9,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,0,30,2,0.0707034342996917,0,LOW,Repeated access to sensitive file
+170,U6,2025-12-26 09:31:00,9,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,0,21,3,0.1130478440009067,0,LOW,Repeated access to sensitive file
+168,U6,2025-12-26 09:45:00,9,78.176.105.12,Windows-Laptop,Chennai,file_access,source_code.zip,1,0,0,13,4,-0.1095283695120513,1,MEDIUM,New IP address detected; Repeated access to sensitive file
+161,U6,2025-12-26 09:47:00,9,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,0,21,5,0.0702879628458925,0,LOW,Repeated access to sensitive file
+156,U6,2025-12-26 09:49:00,9,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,0,30,6,-0.0118206326809008,1,LOW,Repeated access to sensitive file
+157,U6,2025-12-26 10:13:00,10,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,0,30,5,0.0347292550843357,0,LOW,Repeated access to sensitive file
+176,U6,2025-12-26 22:41:00,22,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,0,0.1594848169696938,0,LOW,Access outside office hours; Repeated access to sensitive file
+178,U6,2025-12-26 23:35:00,23,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+472,U6,2025-12-27 01:40:00,1,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,0,0.091754436576066,0,LOW,Access outside office hours; Repeated access to sensitive file
+474,U6,2025-12-27 02:02:00,2,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,1,0.214388005258475,0,LOW,Access outside office hours; Repeated access to sensitive file
+453,U6,2025-12-27 02:16:00,2,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+451,U6,2025-12-27 02:37:00,2,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+464,U6,2025-12-27 02:47:00,2,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+480,U6,2025-12-27 02:57:00,2,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,1,13,4,0.0845212916729736,0,LOW,Access outside office hours; Repeated access to sensitive file
+460,U6,2025-12-27 04:09:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,0,0.1594848169696938,0,LOW,Access outside office hours; Repeated access to sensitive file
+462,U6,2025-12-27 04:11:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,1,13,1,0.098362428553403,0,LOW,Access outside office hours; Repeated access to sensitive file
+463,U6,2025-12-27 04:16:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,2,0.1861735456223355,0,LOW,Access outside office hours; Repeated access to sensitive file
+457,U6,2025-12-27 04:29:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+468,U6,2025-12-27 04:52:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,4,0.2248820838720004,0,LOW,Access outside office hours; Repeated access to sensitive file
+476,U6,2025-12-27 05:02:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,5,0.202985523964385,0,LOW,Access outside office hours; Repeated access to sensitive file
+454,U6,2025-12-27 05:18:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+477,U6,2025-12-27 05:20:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,1,13,4,0.0845212916729736,0,LOW,Access outside office hours; Repeated access to sensitive file
+479,U6,2025-12-27 05:22:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,5,0.1701960061508569,0,LOW,Access outside office hours; Repeated access to sensitive file
+473,U6,2025-12-27 05:29:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,6,0.1629726173050666,0,LOW,Access outside office hours; Repeated access to sensitive file
+467,U6,2025-12-27 05:31:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,6,0.1629726173050666,0,LOW,Access outside office hours; Repeated access to sensitive file
+461,U6,2025-12-27 06:30:00,6,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+466,U6,2025-12-27 06:44:00,6,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,1,0.1531015495487706,0,LOW,Access outside office hours; Repeated access to sensitive file
+470,U6,2025-12-27 06:44:00,6,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,1,13,2,0.1110355626925602,0,LOW,Access outside office hours; Repeated access to sensitive file
+456,U6,2025-12-27 06:53:00,6,71.163.4.178,Windows-Laptop,Chennai,file_access,design.pdf,1,0,1,21,3,0.023560195753474,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+452,U6,2025-12-27 07:27:00,7,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+475,U6,2025-12-27 07:35:00,7,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,4,0.2248820838720004,0,LOW,Access outside office hours; Repeated access to sensitive file
+465,U6,2025-12-27 07:38:00,7,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,5,0.1975602466272924,0,LOW,Access outside office hours; Repeated access to sensitive file
+471,U6,2025-12-27 07:41:00,7,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,1,13,6,0.0442870257999299,0,LOW,Access outside office hours; Repeated access to sensitive file
+455,U6,2025-12-27 08:20:00,8,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,4,0.2248820838720004,0,LOW,Access outside office hours; Repeated access to sensitive file
+478,U6,2025-12-27 08:59:00,8,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,1,13,1,0.098362428553403,0,LOW,Access outside office hours; Repeated access to sensitive file
+458,U6,2025-12-27 09:07:00,9,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,0,30,2,0.0707034342996917,0,LOW,Repeated access to sensitive file
+459,U6,2025-12-27 09:52:00,9,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,0,13,2,0.0227825005289002,0,LOW,Repeated access to sensitive file
+469,U6,2025-12-27 10:19:00,10,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,0,21,1,0.0940738671925586,0,LOW,Repeated access to sensitive file
+779,U6,2025-12-28 02:36:00,2,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,0,0.1614999571015668,0,LOW,Access outside office hours; Repeated access to sensitive file
+770,U6,2025-12-28 02:49:00,2,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,1,0.1531015495487706,0,LOW,Access outside office hours; Repeated access to sensitive file
+772,U6,2025-12-28 03:04:00,3,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,2,0.1861735456223355,0,LOW,Access outside office hours; Repeated access to sensitive file
+754,U6,2025-12-28 03:46:00,3,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,2,0.2319409885695964,0,LOW,Access outside office hours; Repeated access to sensitive file
+764,U6,2025-12-28 03:47:00,3,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,1,13,3,0.1073913399242606,0,LOW,Access outside office hours; Repeated access to sensitive file
+780,U6,2025-12-28 04:06:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,2,0.1861735456223355,0,LOW,Access outside office hours; Repeated access to sensitive file
+758,U6,2025-12-28 04:08:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+773,U6,2025-12-28 04:13:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+767,U6,2025-12-28 04:32:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,5,0.1975602466272924,0,LOW,Access outside office hours; Repeated access to sensitive file
+778,U6,2025-12-28 04:44:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,6,0.1579133327122481,0,LOW,Access outside office hours; Repeated access to sensitive file
+751,U6,2025-12-28 04:45:00,4,192.168.1.30,MacBook,Chennai,file_access,report.docx,0,1,1,30,7,-0.0847444518986225,1,MEDIUM,New device detected; Access outside office hours; Repeated access to sensitive file
+774,U6,2025-12-28 04:45:00,4,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,8,-0.0052495464142502,1,LOW,Access outside office hours; Repeated access to sensitive file
+768,U6,2025-12-28 05:09:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,5,0.202985523964385,0,LOW,Access outside office hours; Repeated access to sensitive file
+757,U6,2025-12-28 05:19:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,5,0.1975602466272924,0,LOW,Access outside office hours; Repeated access to sensitive file
+777,U6,2025-12-28 05:35:00,5,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,5,0.1701960061508569,0,LOW,Access outside office hours; Repeated access to sensitive file
+755,U6,2025-12-28 06:01:00,6,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,3,0.1974261455378965,0,LOW,Access outside office hours; Repeated access to sensitive file
+775,U6,2025-12-28 06:09:00,6,192.168.1.30,Windows-Laptop,Chennai,file_access,source_code.zip,0,0,1,13,4,0.0845212916729736,0,LOW,Access outside office hours; Repeated access to sensitive file
+753,U6,2025-12-28 06:14:00,6,66.52.60.21,Windows-Laptop,Chennai,file_access,report.docx,1,0,1,30,4,-0.019504250650116,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+776,U6,2025-12-28 06:27:00,6,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,4,0.1738648850898753,0,LOW,Access outside office hours; Repeated access to sensitive file
+759,U6,2025-12-28 06:32:00,6,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,5,0.1701960061508569,0,LOW,Access outside office hours; Repeated access to sensitive file
+760,U6,2025-12-28 06:42:00,6,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,5,0.1701960061508569,0,LOW,Access outside office hours; Repeated access to sensitive file
+765,U6,2025-12-28 07:30:00,7,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,2,0.2319409885695964,0,LOW,Access outside office hours; Repeated access to sensitive file
+771,U6,2025-12-28 07:36:00,7,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,1,30,2,0.1861735456223355,0,LOW,Access outside office hours; Repeated access to sensitive file
+756,U6,2025-12-28 07:58:00,7,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,1,21,2,0.2319409885695964,0,LOW,Access outside office hours; Repeated access to sensitive file
+762,U6,2025-12-28 08:01:00,8,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+752,U6,2025-12-28 08:52:00,8,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+766,U6,2025-12-28 09:07:00,9,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,0,26,1,0.0962675390521994,0,LOW,Repeated access to sensitive file
+761,U6,2025-12-28 09:15:00,9,192.168.1.30,Windows-Laptop,Chennai,file_access,payroll.xlsx,0,0,0,26,2,0.1216781178412125,0,LOW,Repeated access to sensitive file
+769,U6,2025-12-28 09:30:00,9,192.168.1.30,Windows-Laptop,Chennai,file_access,report.docx,0,0,0,30,3,0.0637677824695112,0,LOW,Repeated access to sensitive file
+763,U6,2025-12-28 09:32:00,9,192.168.1.30,Windows-Laptop,Chennai,file_access,design.pdf,0,0,0,21,4,0.0959251422343462,0,LOW,Repeated access to sensitive file
+206,U7,2025-12-26 00:16:00,0,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,21,0,0.1594848169696938,0,LOW,Access outside office hours; Repeated access to sensitive file
+193,U7,2025-12-26 01:54:00,1,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,0,0.1738781721919158,0,LOW,Access outside office hours; Repeated access to sensitive file
+195,U7,2025-12-26 02:09:00,2,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,1,0.2193812732742494,0,LOW,Access outside office hours; Repeated access to sensitive file
+210,U7,2025-12-26 02:26:00,2,43.87.197.211,Linux-Workstation,Bangalore,file_access,report.docx,1,0,1,21,2,0.0175906330592372,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+189,U7,2025-12-26 02:27:00,2,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+202,U7,2025-12-26 02:31:00,2,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+208,U7,2025-12-26 02:55:00,2,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+181,U7,2025-12-26 02:56:00,2,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+186,U7,2025-12-26 03:04:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,6,0.1704190226646334,0,LOW,Access outside office hours; Repeated access to sensitive file
+207,U7,2025-12-26 03:10:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,6,0.1624315624426825,0,LOW,Access outside office hours; Repeated access to sensitive file
+203,U7,2025-12-26 04:04:00,4,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,21,2,0.2319409885695964,0,LOW,Access outside office hours; Repeated access to sensitive file
+200,U7,2025-12-26 05:10:00,5,192.168.0.223,Windows-Laptop,Bangalore,file_access,source_code.zip,0,1,1,23,0,-0.0623992745620841,1,MEDIUM,New device detected; Access outside office hours; Repeated access to sensitive file
+192,U7,2025-12-26 05:39:00,5,42.76.86.124,Linux-Workstation,Bangalore,file_access,source_code.zip,1,0,1,23,1,0.004646209447999,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+190,U7,2025-12-26 05:59:00,5,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,21,2,0.2319409885695964,0,LOW,Access outside office hours; Repeated access to sensitive file
+204,U7,2025-12-26 06:24:00,6,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+205,U7,2025-12-26 06:26:00,6,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+196,U7,2025-12-26 06:48:00,6,192.168.0.223,Windows-Laptop,Bangalore,file_access,report.docx,0,0,1,21,3,0.2398859867272167,0,LOW,Access outside office hours; Repeated access to sensitive file
+188,U7,2025-12-26 07:01:00,7,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+185,U7,2025-12-26 07:51:00,7,192.168.0.223,Windows-Laptop,Bangalore,file_access,payroll.xlsx,0,0,1,24,1,0.2183723170251854,0,LOW,Access outside office hours; Repeated access to sensitive file
+209,U7,2025-12-26 08:03:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,1,0.2183723170251854,0,LOW,Access outside office hours; Repeated access to sensitive file
+182,U7,2025-12-26 08:22:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+191,U7,2025-12-26 08:26:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,21,3,0.2398859867272167,0,LOW,Access outside office hours; Repeated access to sensitive file
+187,U7,2025-12-26 08:33:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+198,U7,2025-12-26 08:53:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,4,0.2275834248468377,0,LOW,Access outside office hours; Repeated access to sensitive file
+194,U7,2025-12-26 09:00:00,9,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,0,24,5,0.0805114988899441,0,LOW,Repeated access to sensitive file
+201,U7,2025-12-26 09:03:00,9,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,21,6,0.0189082402381625,0,LOW,Repeated access to sensitive file
+184,U7,2025-12-26 09:35:00,9,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,0,23,3,0.1215990082667147,0,LOW,Repeated access to sensitive file
+199,U7,2025-12-26 09:47:00,9,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,21,4,0.0959251422343462,0,LOW,Repeated access to sensitive file
+183,U7,2025-12-26 10:08:00,10,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,22,2,0.1222104358138814,0,LOW,Repeated access to sensitive file
+197,U7,2025-12-26 10:17:00,10,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,0,22,3,0.1146097326818127,0,LOW,Repeated access to sensitive file
+488,U7,2025-12-27 00:52:00,0,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,0,0.1707933529060254,0,LOW,Access outside office hours; Repeated access to sensitive file
+507,U7,2025-12-27 01:34:00,1,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,1,0.2242705164320653,0,LOW,Access outside office hours; Repeated access to sensitive file
+506,U7,2025-12-27 02:44:00,2,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,0,0.1707933529060254,0,LOW,Access outside office hours; Repeated access to sensitive file
+504,U7,2025-12-27 02:58:00,2,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,1,0.2183723170251854,0,LOW,Access outside office hours; Repeated access to sensitive file
+503,U7,2025-12-27 03:03:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,2,0.2328972382826205,0,LOW,Access outside office hours; Repeated access to sensitive file
+502,U7,2025-12-27 03:14:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+499,U7,2025-12-27 03:19:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+489,U7,2025-12-27 03:50:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+494,U7,2025-12-27 04:04:00,4,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+493,U7,2025-12-27 04:20:00,4,63.86.201.186,Linux-Workstation,Bangalore,file_access,payroll.xlsx,1,0,1,24,2,0.0193355623406854,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+497,U7,2025-12-27 04:34:00,4,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+481,U7,2025-12-27 04:41:00,4,69.191.168.41,Linux-Workstation,Bangalore,file_access,source_code.zip,1,0,1,23,4,0.0041949961453551,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+505,U7,2025-12-27 04:46:00,4,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,5,0.2018516394900408,0,LOW,Access outside office hours; Repeated access to sensitive file
+495,U7,2025-12-27 04:55:00,4,38.94.120.21,Linux-Workstation,Bangalore,file_access,payroll.xlsx,1,0,1,24,5,-0.0124753691125678,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+483,U7,2025-12-27 05:02:00,5,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,6,0.1659078000358962,0,LOW,Access outside office hours; Repeated access to sensitive file
+498,U7,2025-12-27 05:06:00,5,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,6,0.1659078000358962,0,LOW,Access outside office hours; Repeated access to sensitive file
+486,U7,2025-12-27 05:38:00,5,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+484,U7,2025-12-27 06:02:00,6,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+492,U7,2025-12-27 06:05:00,6,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,21,3,0.2398859867272167,0,LOW,Access outside office hours; Repeated access to sensitive file
+490,U7,2025-12-27 06:24:00,6,26.240.50.203,Linux-Workstation,Bangalore,file_access,payroll.xlsx,1,0,1,24,3,0.0292340989810812,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+482,U7,2025-12-27 06:50:00,6,192.168.0.223,MacBook,Bangalore,file_access,design.pdf,0,1,1,22,3,-0.0289726658678035,1,LOW,New device detected; Access outside office hours; Repeated access to sensitive file
+509,U7,2025-12-27 07:08:00,7,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+487,U7,2025-12-27 07:12:00,7,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,21,3,0.2398859867272167,0,LOW,Access outside office hours; Repeated access to sensitive file
+510,U7,2025-12-27 07:37:00,7,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+500,U7,2025-12-27 07:54:00,7,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,21,3,0.2398859867272167,0,LOW,Access outside office hours; Repeated access to sensitive file
+501,U7,2025-12-27 08:18:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,2,0.2328972382826205,0,LOW,Access outside office hours; Repeated access to sensitive file
+485,U7,2025-12-27 08:26:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,3,0.2480295008283179,0,LOW,Access outside office hours; Repeated access to sensitive file
+491,U7,2025-12-27 08:52:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,21,3,0.2398859867272167,0,LOW,Access outside office hours; Repeated access to sensitive file
+496,U7,2025-12-27 09:13:00,9,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,21,3,0.1130478440009067,0,LOW,Repeated access to sensitive file
+508,U7,2025-12-27 09:46:00,9,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,21,2,0.1197679436940418,0,LOW,Repeated access to sensitive file
+797,U7,2025-12-28 00:50:00,0,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,0,0.1738781721919158,0,LOW,Access outside office hours; Repeated access to sensitive file
+802,U7,2025-12-28 01:41:00,1,56.161.74.182,Linux-Workstation,Bangalore,file_access,report.docx,1,0,1,21,1,-0.003283491805809,1,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+805,U7,2025-12-28 02:46:00,2,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,21,0,0.1594848169696938,0,LOW,Access outside office hours; Repeated access to sensitive file
+794,U7,2025-12-28 03:06:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,1,0.2242705164320653,0,LOW,Access outside office hours; Repeated access to sensitive file
+782,U7,2025-12-28 03:14:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+788,U7,2025-12-28 03:16:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+808,U7,2025-12-28 03:16:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,4,0.234830235288649,0,LOW,Access outside office hours; Repeated access to sensitive file
+804,U7,2025-12-28 03:40:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,5,0.2039784819912012,0,LOW,Access outside office hours; Repeated access to sensitive file
+801,U7,2025-12-28 03:49:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,5,0.2018516394900408,0,LOW,Access outside office hours; Repeated access to sensitive file
+787,U7,2025-12-28 03:54:00,3,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,21,6,0.1579133327122481,0,LOW,Access outside office hours; Repeated access to sensitive file
+795,U7,2025-12-28 04:28:00,4,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+792,U7,2025-12-28 04:51:00,4,62.199.100.166,Linux-Workstation,Bangalore,file_access,source_code.zip,1,0,1,23,2,0.016623423572831,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+784,U7,2025-12-28 04:53:00,4,72.206.212.20,Linux-Workstation,Bangalore,file_access,report.docx,1,0,1,21,3,0.023560195753474,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+800,U7,2025-12-28 05:08:00,5,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+790,U7,2025-12-28 05:57:00,5,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,1,0.2193812732742494,0,LOW,Access outside office hours; Repeated access to sensitive file
+798,U7,2025-12-28 06:44:00,6,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,1,0.2242705164320653,0,LOW,Access outside office hours; Repeated access to sensitive file
+809,U7,2025-12-28 06:46:00,6,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,2,0.2384090052803198,0,LOW,Access outside office hours; Repeated access to sensitive file
+799,U7,2025-12-28 07:08:00,7,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,1,21,2,0.2319409885695964,0,LOW,Access outside office hours; Repeated access to sensitive file
+796,U7,2025-12-28 07:11:00,7,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+789,U7,2025-12-28 07:23:00,7,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+791,U7,2025-12-28 07:58:00,7,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+786,U7,2025-12-28 08:07:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+785,U7,2025-12-28 08:27:00,8,192.168.0.223,MacBook,Bangalore,file_access,payroll.xlsx,0,0,1,24,2,0.2328972382826205,0,LOW,Access outside office hours; Repeated access to sensitive file
+803,U7,2025-12-28 08:35:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,design.pdf,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+807,U7,2025-12-28 08:41:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,payroll.xlsx,0,0,1,24,4,0.2275834248468377,0,LOW,Access outside office hours; Repeated access to sensitive file
+793,U7,2025-12-28 08:43:00,8,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,5,0.2136231378949387,0,LOW,Access outside office hours; Repeated access to sensitive file
+806,U7,2025-12-28 09:57:00,9,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,21,0,0.0280504082360895,0,LOW,Repeated access to sensitive file
+781,U7,2025-12-28 09:59:00,9,192.168.0.223,Linux-Workstation,Bangalore,file_access,report.docx,0,0,0,21,1,0.0940738671925586,0,LOW,Repeated access to sensitive file
+810,U7,2025-12-28 10:17:00,10,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,0,23,2,0.1280266664279038,0,LOW,Repeated access to sensitive file
+783,U7,2025-12-28 22:31:00,22,192.168.0.223,Linux-Workstation,Bangalore,file_access,source_code.zip,0,0,1,23,0,0.1736533829261376,0,LOW,Access outside office hours; Repeated access to sensitive file
+240,U8,2025-12-26 01:37:00,1,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,0,0.1738781721919158,0,LOW,Access outside office hours; Repeated access to sensitive file
+221,U8,2025-12-26 01:47:00,1,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+231,U8,2025-12-26 01:48:00,1,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,2,0.2078623686486828,0,LOW,Access outside office hours; Repeated access to sensitive file
+216,U8,2025-12-26 02:22:00,2,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+226,U8,2025-12-26 02:40:00,2,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+227,U8,2025-12-26 02:45:00,2,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+233,U8,2025-12-26 03:11:00,3,46.189.155.215,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,1,0,1,28,3,0.0097092258126413,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+228,U8,2025-12-26 03:22:00,3,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+236,U8,2025-12-26 03:33:00,3,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+217,U8,2025-12-26 03:34:00,3,192.168.0.126,Linux-Workstation,Hyderabad,file_access,source_code.zip,0,1,1,20,5,-0.0399770954095529,1,LOW,New device detected; Access outside office hours; Repeated access to sensitive file
+225,U8,2025-12-26 04:07:00,4,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,4,0.1975573101262334,0,LOW,Access outside office hours; Repeated access to sensitive file
+238,U8,2025-12-26 04:17:00,4,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+214,U8,2025-12-26 04:42:00,4,26.32.29.109,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,1,0,1,28,2,0.0069550468139135,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+212,U8,2025-12-26 04:55:00,4,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,3,0.2197402617637551,0,LOW,Access outside office hours; Repeated access to sensitive file
+230,U8,2025-12-26 04:56:00,4,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+235,U8,2025-12-26 05:07:00,5,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,5,0.2039784819912012,0,LOW,Access outside office hours; Repeated access to sensitive file
+218,U8,2025-12-26 05:17:00,5,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,5,0.1834451721478565,0,LOW,Access outside office hours; Repeated access to sensitive file
+219,U8,2025-12-26 06:01:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+237,U8,2025-12-26 06:06:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,3,0.2197402617637551,0,LOW,Access outside office hours; Repeated access to sensitive file
+223,U8,2025-12-26 06:19:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+215,U8,2025-12-26 06:21:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+232,U8,2025-12-26 06:41:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+229,U8,2025-12-26 06:56:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,5,0.1834451721478565,0,LOW,Access outside office hours; Repeated access to sensitive file
+239,U8,2025-12-26 07:34:00,7,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+234,U8,2025-12-26 07:35:00,7,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,3,0.2197402617637551,0,LOW,Access outside office hours; Repeated access to sensitive file
+222,U8,2025-12-26 08:16:00,8,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,2,0.2078623686486828,0,LOW,Access outside office hours; Repeated access to sensitive file
+220,U8,2025-12-26 08:40:00,8,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+224,U8,2025-12-26 08:56:00,8,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+211,U8,2025-12-26 09:41:00,9,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,0,22,1,0.1019267214938897,0,LOW,Repeated access to sensitive file
+213,U8,2025-12-26 10:11:00,10,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,0,22,1,0.1019267214938897,0,LOW,Repeated access to sensitive file
+512,U8,2025-12-27 01:41:00,1,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,0,0.1738781721919158,0,LOW,Access outside office hours; Repeated access to sensitive file
+521,U8,2025-12-27 02:21:00,2,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,1,0.1850395379950016,0,LOW,Access outside office hours; Repeated access to sensitive file
+516,U8,2025-12-27 02:27:00,2,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+524,U8,2025-12-27 02:27:00,2,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+511,U8,2025-12-27 02:57:00,2,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+529,U8,2025-12-27 03:37:00,3,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,1,0.1850395379950016,0,LOW,Access outside office hours; Repeated access to sensitive file
+520,U8,2025-12-27 04:30:00,4,192.168.0.126,MacBook,Hyderabad,file_access,payroll.xlsx,0,1,1,28,1,-0.0558025071702,1,MEDIUM,New device detected; Access outside office hours; Repeated access to sensitive file
+538,U8,2025-12-27 04:54:00,4,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,1,0.1850395379950016,0,LOW,Access outside office hours; Repeated access to sensitive file
+539,U8,2025-12-27 05:28:00,5,192.168.0.126,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,1,28,2,0.2078623686486828,0,LOW,Access outside office hours; Repeated access to sensitive file
+523,U8,2025-12-27 05:32:00,5,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,2,0.2078623686486828,0,LOW,Access outside office hours; Repeated access to sensitive file
+517,U8,2025-12-27 05:38:00,5,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+525,U8,2025-12-27 05:43:00,5,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+531,U8,2025-12-27 05:46:00,5,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,5,0.1989291942242196,0,LOW,Access outside office hours; Repeated access to sensitive file
+526,U8,2025-12-27 06:30:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,4,0.2242008800742687,0,LOW,Access outside office hours; Repeated access to sensitive file
+518,U8,2025-12-27 06:36:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+540,U8,2025-12-27 06:49:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+534,U8,2025-12-27 07:10:00,7,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+522,U8,2025-12-27 07:37:00,7,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+532,U8,2025-12-27 07:54:00,7,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,2,0.2078623686486828,0,LOW,Access outside office hours; Repeated access to sensitive file
+527,U8,2025-12-27 08:22:00,8,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+514,U8,2025-12-27 08:57:00,8,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,1,0.1850395379950016,0,LOW,Access outside office hours; Repeated access to sensitive file
+537,U8,2025-12-27 09:09:00,9,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,0,22,2,0.1222104358138814,0,LOW,Repeated access to sensitive file
+535,U8,2025-12-27 09:10:00,9,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,0,20,3,0.1146022745849121,0,LOW,Repeated access to sensitive file
+528,U8,2025-12-27 09:13:00,9,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,0,28,4,0.0753088142804607,0,LOW,Repeated access to sensitive file
+515,U8,2025-12-27 09:21:00,9,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,0,20,5,0.0632845845212124,0,LOW,Repeated access to sensitive file
+513,U8,2025-12-27 09:32:00,9,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,0,20,5,0.0632845845212124,0,LOW,Repeated access to sensitive file
+530,U8,2025-12-27 09:33:00,9,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,0,28,6,0.0107959130764168,0,LOW,Repeated access to sensitive file
+536,U8,2025-12-27 09:47:00,9,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,0,28,7,-0.0209199549825724,1,LOW,Repeated access to sensitive file
+533,U8,2025-12-27 09:49:00,9,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,0,20,8,-0.050805521593065,1,MEDIUM,Repeated access to sensitive file
+519,U8,2025-12-27 23:59:00,23,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,0,0.1738781721919158,0,LOW,Access outside office hours; Repeated access to sensitive file
+838,U8,2025-12-28 01:46:00,1,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,0,0.1294976709362819,0,LOW,Access outside office hours; Repeated access to sensitive file
+824,U8,2025-12-28 02:08:00,2,192.168.0.126,MacBook,Hyderabad,file_access,payroll.xlsx,0,0,1,28,1,0.1850395379950016,0,LOW,Access outside office hours; Repeated access to sensitive file
+819,U8,2025-12-28 02:10:00,2,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+822,U8,2025-12-28 02:18:00,2,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+825,U8,2025-12-28 02:21:00,2,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+827,U8,2025-12-28 02:35:00,2,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,5,0.2039784819912012,0,LOW,Access outside office hours; Repeated access to sensitive file
+831,U8,2025-12-28 02:55:00,2,192.168.0.126,MacBook,Hyderabad,file_access,source_code.zip,0,0,1,20,5,0.1989291942242196,0,LOW,Access outside office hours; Repeated access to sensitive file
+832,U8,2025-12-28 03:14:00,3,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+835,U8,2025-12-28 03:23:00,3,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,3,0.2197402617637551,0,LOW,Access outside office hours; Repeated access to sensitive file
+836,U8,2025-12-28 04:18:00,4,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,1,0.2193812732742494,0,LOW,Access outside office hours; Repeated access to sensitive file
+814,U8,2025-12-28 04:25:00,4,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,1,0.2193812732742494,0,LOW,Access outside office hours; Repeated access to sensitive file
+820,U8,2025-12-28 05:38:00,5,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,0,0.1294976709362819,0,LOW,Access outside office hours; Repeated access to sensitive file
+821,U8,2025-12-28 05:40:00,5,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,1,0.2193812732742494,0,LOW,Access outside office hours; Repeated access to sensitive file
+834,U8,2025-12-28 06:14:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+830,U8,2025-12-28 06:20:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+840,U8,2025-12-28 06:41:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,2,0.2327204495278125,0,LOW,Access outside office hours; Repeated access to sensitive file
+826,U8,2025-12-28 06:45:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,3,0.2423021386894044,0,LOW,Access outside office hours; Repeated access to sensitive file
+828,U8,2025-12-28 06:52:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,1,28,4,0.1975573101262334,0,LOW,Access outside office hours; Repeated access to sensitive file
+812,U8,2025-12-28 06:54:00,6,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,5,0.1989291942242196,0,LOW,Access outside office hours; Repeated access to sensitive file
+839,U8,2025-12-28 07:11:00,7,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,6,0.1565343779881863,0,LOW,Access outside office hours; Repeated access to sensitive file
+811,U8,2025-12-28 07:20:00,7,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,6,0.1565343779881863,0,LOW,Access outside office hours; Repeated access to sensitive file
+818,U8,2025-12-28 07:25:00,7,192.168.0.126,Windows-Laptop,Hyderabad,file_access,design.pdf,0,0,1,20,6,0.1565343779881863,0,LOW,Access outside office hours; Repeated access to sensitive file
+817,U8,2025-12-28 07:26:00,7,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,7,0.0889920828338332,0,LOW,Access outside office hours; Repeated access to sensitive file
+815,U8,2025-12-28 07:58:00,7,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+833,U8,2025-12-28 09:22:00,9,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,0,20,0,0.0268184317266886,0,LOW,Repeated access to sensitive file
+813,U8,2025-12-28 09:38:00,9,192.168.0.126,Linux-Workstation,Hyderabad,file_access,payroll.xlsx,0,0,0,28,1,0.0659649694775555,0,LOW,Repeated access to sensitive file
+816,U8,2025-12-28 09:45:00,9,192.168.0.126,Windows-Laptop,Hyderabad,file_access,report.docx,0,0,0,22,2,0.1222104358138814,0,LOW,Repeated access to sensitive file
+823,U8,2025-12-28 10:15:00,10,192.168.0.126,Windows-Laptop,Hyderabad,file_access,payroll.xlsx,0,0,0,28,3,0.0907909312253949,0,LOW,Repeated access to sensitive file
+829,U8,2025-12-28 23:41:00,23,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,0,0.1586793886616821,0,LOW,Access outside office hours; Repeated access to sensitive file
+837,U8,2025-12-28 23:47:00,23,192.168.0.126,Windows-Laptop,Hyderabad,file_access,source_code.zip,0,0,1,20,1,0.2123582908124015,0,LOW,Access outside office hours; Repeated access to sensitive file
+254,U9,2025-12-26 01:41:00,1,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,0,0.1614999571015668,0,LOW,Access outside office hours; Repeated access to sensitive file
+259,U9,2025-12-26 01:51:00,1,23.147.55.189,MacBook,Chennai,file_access,design.pdf,1,0,1,26,1,0.0099846321809017,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+252,U9,2025-12-26 02:02:00,2,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+265,U9,2025-12-26 02:10:00,2,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+264,U9,2025-12-26 02:24:00,2,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,4,0.2275834248468377,0,LOW,Access outside office hours; Repeated access to sensitive file
+260,U9,2025-12-26 02:27:00,2,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,5,0.2039784819912012,0,LOW,Access outside office hours; Repeated access to sensitive file
+244,U9,2025-12-26 02:31:00,2,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,6,0.1312796933788519,0,LOW,Access outside office hours; Repeated access to sensitive file
+242,U9,2025-12-26 02:42:00,2,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,6,0.1659078000358962,0,LOW,Access outside office hours; Repeated access to sensitive file
+249,U9,2025-12-26 03:02:00,3,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,6,0.1629726173050666,0,LOW,Access outside office hours; Repeated access to sensitive file
+251,U9,2025-12-26 03:12:00,3,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,5,0.2039784819912012,0,LOW,Access outside office hours; Repeated access to sensitive file
+243,U9,2025-12-26 03:18:00,3,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,6,0.1659078000358962,0,LOW,Access outside office hours; Repeated access to sensitive file
+262,U9,2025-12-26 03:22:00,3,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,7,0.0934483130912789,0,LOW,Access outside office hours; Repeated access to sensitive file
+246,U9,2025-12-26 04:07:00,4,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,3,0.2184563327031133,0,LOW,Access outside office hours; Repeated access to sensitive file
+241,U9,2025-12-26 04:13:00,4,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+268,U9,2025-12-26 04:36:00,4,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,2,0.2328972382826205,0,LOW,Access outside office hours; Repeated access to sensitive file
+247,U9,2025-12-26 04:56:00,4,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+256,U9,2025-12-26 05:09:00,5,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+248,U9,2025-12-26 05:26:00,5,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+266,U9,2025-12-26 05:29:00,5,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+269,U9,2025-12-26 05:32:00,5,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,5,0.2039784819912012,0,LOW,Access outside office hours; Repeated access to sensitive file
+257,U9,2025-12-26 06:08:00,6,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+245,U9,2025-12-26 06:46:00,6,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,1,0.2183723170251854,0,LOW,Access outside office hours; Repeated access to sensitive file
+258,U9,2025-12-26 06:53:00,6,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,2,0.2328972382826205,0,LOW,Access outside office hours; Repeated access to sensitive file
+250,U9,2025-12-26 07:00:00,7,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,3,0.2184563327031133,0,LOW,Access outside office hours; Repeated access to sensitive file
+267,U9,2025-12-26 07:02:00,7,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,4,0.1966345094787442,0,LOW,Access outside office hours; Repeated access to sensitive file
+261,U9,2025-12-26 07:05:00,7,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,5,0.2018516394900408,0,LOW,Access outside office hours; Repeated access to sensitive file
+263,U9,2025-12-26 07:52:00,7,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+253,U9,2025-12-26 08:20:00,8,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,1,0.2183723170251854,0,LOW,Access outside office hours; Repeated access to sensitive file
+270,U9,2025-12-26 09:42:00,9,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,0,26,0,0.0386125564289886,0,LOW,Repeated access to sensitive file
+255,U9,2025-12-26 10:24:00,10,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,0,18,1,0.0727604834463404,0,LOW,Repeated access to sensitive file
+541,U9,2025-12-27 01:54:00,1,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,0,0.1614999571015668,0,LOW,Access outside office hours; Repeated access to sensitive file
+542,U9,2025-12-27 01:56:00,1,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+546,U9,2025-12-27 02:04:00,2,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,2,0.2328972382826205,0,LOW,Access outside office hours; Repeated access to sensitive file
+550,U9,2025-12-27 02:16:00,2,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,3,0.2184563327031133,0,LOW,Access outside office hours; Repeated access to sensitive file
+547,U9,2025-12-27 02:22:00,2,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,4,0.2275834248468377,0,LOW,Access outside office hours; Repeated access to sensitive file
+543,U9,2025-12-27 02:24:00,2,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,5,0.1597342044625954,0,LOW,Access outside office hours; Repeated access to sensitive file
+564,U9,2025-12-27 02:49:00,2,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,6,0.1624315624426825,0,LOW,Access outside office hours; Repeated access to sensitive file
+567,U9,2025-12-27 02:50:00,2,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,7,0.0934483130912789,0,LOW,Access outside office hours; Repeated access to sensitive file
+565,U9,2025-12-27 03:33:00,3,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,2,0.2118435065043197,0,LOW,Access outside office hours; Repeated access to sensitive file
+549,U9,2025-12-27 03:50:00,3,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+570,U9,2025-12-27 04:08:00,4,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,2,0.2118435065043197,0,LOW,Access outside office hours; Repeated access to sensitive file
+563,U9,2025-12-27 04:18:00,4,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,3,0.2184563327031133,0,LOW,Access outside office hours; Repeated access to sensitive file
+566,U9,2025-12-27 04:43:00,4,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+562,U9,2025-12-27 05:04:00,5,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,3,0.2184563327031133,0,LOW,Access outside office hours; Repeated access to sensitive file
+554,U9,2025-12-27 05:25:00,5,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+558,U9,2025-12-27 05:30:00,5,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+555,U9,2025-12-27 05:55:00,5,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+568,U9,2025-12-27 06:10:00,6,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,3,0.2184563327031133,0,LOW,Access outside office hours; Repeated access to sensitive file
+559,U9,2025-12-27 06:25:00,6,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+552,U9,2025-12-27 08:16:00,8,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,0,0.1614999571015668,0,LOW,Access outside office hours; Repeated access to sensitive file
+557,U9,2025-12-27 08:22:00,8,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+545,U9,2025-12-27 08:29:00,8,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+560,U9,2025-12-27 08:33:00,8,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+544,U9,2025-12-27 09:17:00,9,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,0,22,3,0.1146097326818127,0,LOW,Repeated access to sensitive file
+553,U9,2025-12-27 09:19:00,9,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,0,26,4,0.0933990593371649,0,LOW,Repeated access to sensitive file
+569,U9,2025-12-27 09:21:00,9,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,0,22,5,0.0761147949365275,0,LOW,Repeated access to sensitive file
+561,U9,2025-12-27 09:28:00,9,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,0,24,5,0.0805114988899441,0,LOW,Repeated access to sensitive file
+548,U9,2025-12-27 09:39:00,9,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,0,24,4,0.1010784753210406,0,LOW,Repeated access to sensitive file
+551,U9,2025-12-27 09:49:00,9,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,0,18,5,0.0310698248912247,0,LOW,Repeated access to sensitive file
+556,U9,2025-12-27 09:49:00,9,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,0,24,6,0.0269587041897507,0,LOW,Repeated access to sensitive file
+860,U9,2025-12-28 01:23:00,1,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,0,0.1738781721919158,0,LOW,Access outside office hours; Repeated access to sensitive file
+849,U9,2025-12-28 01:48:00,1,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+866,U9,2025-12-28 02:28:00,2,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,1,0.1910798189088104,0,LOW,Access outside office hours; Repeated access to sensitive file
+846,U9,2025-12-28 03:10:00,3,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,1,0.2142549680599869,0,LOW,Access outside office hours; Repeated access to sensitive file
+843,U9,2025-12-28 03:11:00,3,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,2,0.2346090260971549,0,LOW,Access outside office hours; Repeated access to sensitive file
+850,U9,2025-12-28 03:12:00,3,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+864,U9,2025-12-28 03:20:00,3,45.207.139.250,MacBook,Chennai,file_access,design.pdf,1,0,1,26,4,0.0040475956017017,0,LOW,New IP address detected; Access outside office hours; Repeated access to sensitive file
+854,U9,2025-12-28 03:32:00,3,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,4,0.2275834248468377,0,LOW,Access outside office hours; Repeated access to sensitive file
+865,U9,2025-12-28 03:50:00,3,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,5,0.1597342044625954,0,LOW,Access outside office hours; Repeated access to sensitive file
+856,U9,2025-12-28 04:14:00,4,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+870,U9,2025-12-28 04:17:00,4,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,4,0.1966345094787442,0,LOW,Access outside office hours; Repeated access to sensitive file
+861,U9,2025-12-28 04:38:00,4,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+852,U9,2025-12-28 04:43:00,4,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,4,0.2231097621493155,0,LOW,Access outside office hours; Repeated access to sensitive file
+868,U9,2025-12-28 04:56:00,4,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,4,0.2289918824916088,0,LOW,Access outside office hours; Repeated access to sensitive file
+853,U9,2025-12-28 05:14:00,5,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,5,0.2039784819912012,0,LOW,Access outside office hours; Repeated access to sensitive file
+845,U9,2025-12-28 06:05:00,6,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,1,0.1910798189088104,0,LOW,Access outside office hours; Repeated access to sensitive file
+863,U9,2025-12-28 06:06:00,6,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,2,0.2328972382826205,0,LOW,Access outside office hours; Repeated access to sensitive file
+857,U9,2025-12-28 06:10:00,6,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+848,U9,2025-12-28 06:47:00,6,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,3,0.2393236845384958,0,LOW,Access outside office hours; Repeated access to sensitive file
+855,U9,2025-12-28 07:26:00,7,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,1,0.2193812732742494,0,LOW,Access outside office hours; Repeated access to sensitive file
+862,U9,2025-12-28 07:53:00,7,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,1,0.2183723170251854,0,LOW,Access outside office hours; Repeated access to sensitive file
+847,U9,2025-12-28 07:58:00,7,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,1,26,2,0.2296818114337608,0,LOW,Access outside office hours; Repeated access to sensitive file
+869,U9,2025-12-28 08:25:00,8,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,1,22,3,0.2447802908634409,0,LOW,Access outside office hours; Repeated access to sensitive file
+867,U9,2025-12-28 08:44:00,8,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,1,24,3,0.2428614782896069,0,LOW,Access outside office hours; Repeated access to sensitive file
+841,U9,2025-12-28 09:29:00,9,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,0,26,1,0.0962675390521994,0,LOW,Repeated access to sensitive file
+858,U9,2025-12-28 09:46:00,9,192.168.0.91,MacBook,Chennai,file_access,source_code.zip,0,0,0,22,1,0.1019267214938897,0,LOW,Repeated access to sensitive file
+859,U9,2025-12-28 10:05:00,10,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,0,26,2,0.1216781178412125,0,LOW,Repeated access to sensitive file
+844,U9,2025-12-28 10:17:00,10,192.168.0.91,MacBook,Chennai,file_access,design.pdf,0,0,0,26,3,0.1124188202010196,0,LOW,Repeated access to sensitive file
+842,U9,2025-12-28 10:24:00,10,192.168.0.91,MacBook,Chennai,file_access,payroll.xlsx,0,0,0,24,4,0.1010784753210406,0,LOW,Repeated access to sensitive file
+851,U9,2025-12-28 23:54:00,23,192.168.0.91,MacBook,Chennai,file_access,report.docx,0,0,1,18,0,0.1345936685566365,0,LOW,Access outside office hours; Repeated access to sensitive file
